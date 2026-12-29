@@ -176,7 +176,7 @@ h2 { margin-bottom: 0; font-size: var(--heading-size); }
 .combined-note { grid-column: 1 / -1; padding: 0 18px 18px; }
 .view-band { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; background: var(--pine); color: #fff; }
 .view-band-photo { position: relative; margin: 0; align-self: center; overflow: hidden; }
-.view-band-photo img { display: block; width: 100%; height: clamp(260px, 25vw, 340px); object-fit: cover; }
+.view-band-photo img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 40%; }
 .view-band-copy { align-self: center; max-width: 490px; padding: 28px 10%; }
 .view-band-copy .eyebrow { color: #dedbd1; }
 .view-band-copy h2 { margin-bottom: 18px; font-size: var(--heading-size); }
@@ -327,7 +327,7 @@ h2 { margin-bottom: 0; font-size: var(--heading-size); }
   .apartment-body { padding: 22px; }
   .apartment-description, .feature-list { min-height: 0; }
   .view-band { grid-template-columns: 1fr; }
-  .view-band-photo img { height: clamp(200px, 55vw, 280px); }
+  .view-band-photo img { height: auto; }
   .view-band-copy { padding: 28px 8%; }
   .amenities { gap: 16px; padding-block: 28px; }
   .amenities-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 16px; }

@@ -387,6 +387,7 @@ document.querySelectorAll(".photo-gallery[data-gallery]").forEach((gallery) => {
   const previous = gallery.querySelector("[data-gallery-prev]");
   const next = gallery.querySelector("[data-gallery-next]");
   let activeIndex = 0;
+  let failedInRow = 0;
 
   if (!images.length || !image || !counter || !previous || !next) return;
 
@@ -395,13 +396,23 @@ document.querySelectorAll(".photo-gallery[data-gallery]").forEach((gallery) => {
     const nextImage = new Image();
     nextImage.onload = () => {
       if (requestedIndex !== activeIndex) return;
+      failedInRow = 0;
       const isCover = requestedIndex === 0 && Boolean(gallery.dataset.coverAlt);
       image.classList.toggle("gallery-cover", isCover);
       image.src = nextImage.src;
       image.alt = isCover ? gallery.dataset.coverAlt : gallery.dataset.alt || "";
       counter.textContent = `${requestedIndex + 1} / ${images.length}`;
     };
+    nextImage.onerror = () => {
+      if (requestedIndex !== activeIndex) return;
+      console.warn("Galeriebild konnte nicht geladen werden:", images[requestedIndex]);
+      failedInRow += 1;
+      if (failedInRow >= images.length) return;
+      activeIndex = (activeIndex + 1) % images.length;
+      showImage();
+    };
     nextImage.src = images[requestedIndex];
+    [1, -1].forEach((step) => { new Image().src = images[(requestedIndex + step + images.length) % images.length]; });
     previous.hidden = images.length < 2;
     next.hidden = images.length < 2;
     counter.hidden = images.length < 2;
