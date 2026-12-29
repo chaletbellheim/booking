@@ -175,7 +175,8 @@ h2 { margin-bottom: 0; font-size: var(--heading-size); }
 .combined-note { color: var(--muted); font-size: 9px; }
 .combined-note { grid-column: 1 / -1; padding: 0 18px 18px; }
 .view-band { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; background: var(--pine); color: #fff; }
-.view-band > img { width: 100%; height: clamp(260px, 25vw, 340px); align-self: center; object-fit: cover; }
+.view-band-photo { position: relative; margin: 0; align-self: center; overflow: hidden; }
+.view-band-photo img { display: block; width: 100%; height: clamp(260px, 25vw, 340px); object-fit: cover; }
 .view-band-copy { align-self: center; max-width: 490px; padding: 28px 10%; }
 .view-band-copy .eyebrow { color: #dedbd1; }
 .view-band-copy h2 { margin-bottom: 18px; font-size: var(--heading-size); }
@@ -210,24 +211,61 @@ h2 { margin-bottom: 0; font-size: var(--heading-size); }
 .daytrips small { max-width: 245px; color: rgba(255,255,255,.65); font-size: 10px; }
 .trip-caveat { display: block; margin-top: 15px; color: rgba(255,255,255,.55); font-size: 9px; }
 .location { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 5vw, 64px); padding-block: var(--section-space); }
+.location-copy { grid-column: 1 / -1; }
 .location-copy h2 { margin-bottom: 20px; font-size: var(--heading-size); }
 .location-copy > p:not(.eyebrow) { max-width: 420px; margin-bottom: 20px; color: var(--muted); font-size: 12px; }
 .location-image { position: relative; }
 .location-image img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .location-image span { position: absolute; right: 0; bottom: 0; padding: 11px 14px; color: white; background: var(--pine); font-size: 8px; }
+
+.access { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 440px) minmax(0, 1fr); gap: clamp(20px, 3vw, 40px); align-items: center; margin-top: 0; padding-top: 24px; border-top: 1px solid rgba(0,0,0,.12); }
+.access-map { margin: 0; }
+.access-map img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.map-land { fill: #e7e4d9; stroke: var(--pine); stroke-width: 1.5; stroke-linejoin: round; }
+.map-route { stroke: var(--pine); stroke-width: 1.2; stroke-dasharray: 4 4; opacity: .45; }
+.map-verlad { stroke: #c8472f; stroke-width: 3; stroke-linecap: round; }
+.map-verlad-dot { fill: #fff; stroke: #c8472f; stroke-width: 2; }
+.map-city { fill: var(--pine); }
+.map-label { fill: var(--pine); font: 600 13px/1 sans-serif; }
+.map-label-verlad { fill: #c8472f; font-size: 11px; }
+.map-label-main { font-size: 15px; font-weight: 800; }
+.map-pin { fill: #c8472f; stroke: #fff; stroke-width: 2; }
+.map-pulse { fill: rgba(200,71,47,.25); }
+.access-info h3 { margin: 0 0 12px; font-size: 22px; }
+.access-info h4 { margin: 0 0 8px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+.access-info p { margin: 0 0 8px; color: var(--muted); font-size: 12px; }
+.access-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-bottom: 12px; }
+.access-times { margin: 0; padding: 0; list-style: none; font-size: 12px; }
+.access-times li { display: flex; justify-content: space-between; gap: 12px; padding: 3px 0; border-bottom: 1px solid rgba(0,0,0,.12); }
+.access-verlad { padding: 10px 14px; border-left: 3px solid #c8472f; background: rgba(200,71,47,.07); }
+.access-verlad p { margin-bottom: 4px; }
+.access-verlad h4 { margin-bottom: 6px; }
+.access-verlad a { color: #c8472f; font-weight: 700; white-space: nowrap; }
+.access-note { margin: 8px 0 0 !important; font-size: 10px !important; }
+@media (max-width: 760px) { .access { grid-template-columns: 1fr; } .access-map { max-width: 440px; margin: 0 auto; } .access-grid { grid-template-columns: 1fr 1fr; gap: 16px; } }
 .guest-card-band { display: grid; grid-template-columns: .65fr 1fr 1fr; align-items: center; gap: 4%; overflow-x: clip; padding: 61px 10%; color: #fff; background: var(--guest-band); }
-.guest-card-mark { display: block; width: 240px; max-width: 100%; height: auto; filter: drop-shadow(0 5px 8px rgba(0,0,0,.15)); }
+.guest-card-mark { display: block; width: 100%; max-width: 300px; height: auto; border-radius: 6px; box-shadow: 0 8px 22px rgba(0,0,0,.28); transform: rotate(-2deg); }
 .guest-card-band .eyebrow { color: #eae7df; }
 .guest-card-band h2 { font-size: var(--heading-size); }
 .guest-card-copy p { max-width: 420px; margin-bottom: 17px; color: rgba(255,255,255,.83); font-size: 11px; }
-.booking { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: clamp(24px, 5vw, 64px); padding-block: var(--section-space); }
+.kurtaxe { max-width: 420px; margin: 0 0 17px; padding: 14px 16px; background: rgba(255,255,255,.12); border-left: 3px solid rgba(255,255,255,.7); }
+.kurtaxe h3 { margin: 0 0 2px; font-size: 13px; letter-spacing: .04em; }
+.guest-card-copy .kurtaxe-sub { margin: 0 0 8px; font-size: 10px; }
+.kurtaxe ul { margin: 0; padding: 0; list-style: none; font-size: 12px; }
+.kurtaxe li { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; border-bottom: 1px solid rgba(255,255,255,.2); }
+.kurtaxe li:last-child { border-bottom: 0; }
+.booking { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); padding-block: var(--section-space); }
 .booking-copy, .booking-form { min-width: 0; }
 .booking-heading { display: grid; grid-template-columns: minmax(0, 1fr) 120px; align-items: center; gap: 18px; }
 .booking-heading h2 { margin-bottom: 19px; font-size: var(--heading-size); }
 .booking-emblem { width: 120px; height: auto; object-fit: contain; border-radius: 8px; }
 .booking-copy > p:not(.eyebrow) { max-width: 400px; color: var(--muted); font-size: 13px; }
-.booking-copy .booking-contact { display: grid; gap: 2px; margin-top: 20px; color: var(--muted); font-size: 10px; }
-.booking-contact a { overflow-wrap: anywhere; color: var(--pine); font-size: 16px; font-weight: 600; }
+.booking-copy .booking-contact { display: grid; justify-items: start; gap: 12px; margin-top: 24px; }
+.booking-contact-label { color: var(--pine); font-size: 10px; font-weight: 700; letter-spacing: .2em; }
+.booking-copy .booking-contact-text { max-width: 420px; margin: 0; color: var(--muted); font-size: 13px; }
+.booking-contact-button { display: inline-flex; align-items: center; gap: 12px; padding: 14px 24px; color: #fff; background: var(--pine); font-size: 13px; font-weight: 700; letter-spacing: .06em; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+.booking-contact-button:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(0,0,0,.2); }
+.booking-contact-mail { overflow-wrap: anywhere; color: var(--pine); font-size: 14px; font-weight: 600; }
 .booking-copy .booking-note { display: flex; align-items: flex-start; gap: 9px; margin-top: 25px; color: var(--muted); font-size: 10px !important; }
 .status-dot { flex: 0 0 8px; width: 8px; height: 8px; margin-top: 6px; border-radius: 50%; background: var(--clay); }
 .booking-form { display: grid; align-content: start; gap: 15px; padding: 25px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper-deep); }
@@ -289,7 +327,7 @@ h2 { margin-bottom: 0; font-size: var(--heading-size); }
   .apartment-body { padding: 22px; }
   .apartment-description, .feature-list { min-height: 0; }
   .view-band { grid-template-columns: 1fr; }
-  .view-band > img { height: clamp(200px, 55vw, 280px); }
+  .view-band-photo img { height: clamp(200px, 55vw, 280px); }
   .view-band-copy { padding: 28px 8%; }
   .amenities { gap: 16px; padding-block: 28px; }
   .amenities-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 16px; }
@@ -306,7 +344,7 @@ h2 { margin-bottom: 0; font-size: var(--heading-size); }
   .combined-rate .rate-table, .combined-note { grid-column: 1; }
   .location { padding-block: var(--section-space); }
   .guest-card-band { grid-template-columns: 1fr; gap: 20px; padding: 45px 7%; }
-  .guest-card-mark { width: 240px; }
+  .guest-card-mark { width: 260px; }
   .guest-card-copy { grid-column: 1; }
   .booking { padding-block: var(--section-space); gap: 25px; }
   .booking-heading { grid-template-columns: minmax(0, 1fr) 112px; gap: 10px; }
