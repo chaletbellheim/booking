@@ -642,7 +642,7 @@ input, select, textarea, .booking-contact-mail { -webkit-user-select: text; user
 
 /* Über uns */
 .about { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; gap: clamp(28px, 6vw, 80px); padding-block: var(--section-space) 0; }
-.about-photo { position: relative; margin: 0; padding: 12px 12px 46px; background: #fbf8f1; border-radius: 3px; box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 18px 40px -14px rgba(30,40,32,.35); transform: rotate(1.4deg); }
+.about-photo { position: relative; margin: 0; padding: 12px 12px 28px; background: #fbf8f1; border-radius: 3px; box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 18px 40px -14px rgba(30,40,32,.35); transform: rotate(1.4deg); }
 .about-photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 2px; }
 .about-signature { position: absolute; left: 0; right: 0; bottom: 9px; color: var(--pine); font-family: "Caveat", "Segoe Script", cursive; font-size: clamp(20px, 2vw, 26px); font-weight: 600; text-align: center; }
 .about-copy h2 { margin-bottom: 18px; font-size: var(--heading-size); }
