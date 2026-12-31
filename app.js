@@ -807,6 +807,21 @@ if (mainNav && "IntersectionObserver" in window) {
   document.querySelectorAll("main section[id]").forEach((section) => sectionObserver.observe(section));
 }
 
+// Sprungziele nachkorrigieren, falls nachladende Bilder die Seite während des Scrollens verschieben
+document.addEventListener("click", (event) => {
+  const link = event.target instanceof Element && event.target.closest('a[href^="#"]');
+  if (!link) return;
+  const target = document.getElementById(link.getAttribute("href").slice(1));
+  if (!target) return;
+  let tries = 0;
+  const realign = () => {
+    const offset = target.getBoundingClientRect().top - (parseFloat(getComputedStyle(target).scrollMarginTop) || 0);
+    if (Math.abs(offset) > 3 && tries < 4) { tries += 1; const root = document.documentElement; root.style.scrollBehavior = "auto"; window.scrollBy(0, offset); root.style.scrollBehavior = ""; setTimeout(realign, 450); }
+  };
+  if ("onscrollend" in window) window.addEventListener("scrollend", () => setTimeout(realign, 60), { once: true });
+  else setTimeout(realign, 1100);
+});
+
 // Anfrage-Button am Handy: nur zeigen, wenn weder Hero, Anfrage noch Footer sichtbar sind
 const mobileCta = document.querySelector(".mobile-cta");
 if (mobileCta && "IntersectionObserver" in window) {
