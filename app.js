@@ -675,8 +675,10 @@ if (heroImage) {
     autumn: { src: "Fotos/Herbst.jpg", alt: "Walliser Schwarznasenschaf vor goldenen Lärchen im Herbst" },
     winter: { src: "Fotos/Winter.jpg", alt: "Walliser Schwarznasenschaf im verschneiten Bellwald" }
   }[season];
-  heroImage.src = seasonalHero.src;
-  heroImage.alt = seasonalHero.alt;
+  if (!heroImage.getAttribute("src")) {
+    heroImage.src = seasonalHero.src;
+    heroImage.alt = seasonalHero.alt;
+  }
 }
 
 document.querySelectorAll(".photo-gallery[data-gallery]").forEach((gallery) => {
