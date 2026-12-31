@@ -158,7 +158,7 @@
   --wool-texture: radial-gradient(rgba(70, 67, 59, .055) .6px, transparent .8px);
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "DM Sans", "Segoe UI", sans-serif;
-  --heading-size: clamp(29px, 3vw, 38px);
+  --heading-size: clamp(24px, 2.4vw, 32px);
   --section-space: clamp(48px, 6vw, 80px);
   --guest-band: #54534e;
 }
@@ -299,9 +299,10 @@ h2 { margin-bottom: 0; font-size: var(--heading-size); }
 .rate-heading { min-height: 29px; }
 .rate-heading > span { color: var(--muted); font-size: 10px; }
 .rate-heading > span:not(:first-child) { text-align: right; }
-.capacity { display: grid; flex-shrink: 0; justify-items: center; width: 50px; height: 50px; align-content: center; border: 1px solid var(--line); border-radius: 50%; }
+.capacity { display: grid; flex-shrink: 0; justify-items: center; width: 58px; height: 58px; align-content: center; border: 1px solid var(--line); border-radius: 50%; }
 .capacity strong { font-family: var(--serif); font-size: 18px; font-weight: 500; line-height: 1; }
-.capacity small { margin-top: 4px; color: var(--muted); font-size: 8px; }
+.capacity small { margin-top: 3px; color: var(--muted); font-size: 8px; }
+.capacity .capacity-upto { margin: 0 0 2px; }
 .apartment-description { margin: 15px 0 17px; color: var(--muted); font-size: 13px; }
 .feature-list { display: grid; gap: 6px; min-height: 73px; margin: 0 0 18px; padding: 0; list-style: none; color: var(--ink); font-size: 12px; }
 .feature-list li::before { margin-right: 9px; color: var(--clay); content: "\2014"; }
@@ -398,8 +399,8 @@ h2 { margin-bottom: 0; font-size: var(--heading-size); }
 .access-verlad a { color: #c8472f; font-weight: 700; white-space: nowrap; }
 .access-note { margin: 8px 0 0 !important; font-size: 10px !important; }
 @media (max-width: 760px) { .access { grid-template-columns: 1fr; } .access-map { max-width: 440px; margin: 0 auto; } .access-grid { grid-template-columns: 1fr 1fr; gap: 16px; } }
-.guest-card-band { display: grid; grid-template-columns: .65fr 1fr 1fr; align-items: center; gap: 4%; overflow-x: clip; padding: 61px 10%; color: #fff; background: var(--guest-band); }
-.guest-card-mark { display: block; width: 100%; max-width: 300px; height: auto; border-radius: 6px; box-shadow: 0 8px 22px rgba(0,0,0,.28); transform: rotate(-2deg); }
+.guest-card-band { display: grid; grid-template-columns: 1.15fr .8fr 1fr; align-items: center; gap: 4%; overflow-x: clip; padding: 61px 8%; color: #fff; background: var(--guest-band); }
+.guest-card-mark { display: block; width: 100%; max-width: 460px; height: auto; border-radius: 8px; box-shadow: 0 8px 22px rgba(0,0,0,.28); transform: rotate(-2deg); }
 .guest-card-band .eyebrow { color: #eae7df; }
 .guest-card-band h2 { font-size: var(--heading-size); }
 .guest-card-copy p { max-width: 420px; margin-bottom: 17px; color: rgba(255,255,255,.83); font-size: 11px; }
@@ -515,7 +516,7 @@ h2 { margin-bottom: 0; font-size: var(--heading-size); }
   .combined-rate .rate-table, .combined-note { grid-column: 1; }
   .location { padding-block: var(--section-space); }
   .guest-card-band { grid-template-columns: 1fr; gap: 20px; padding: 45px 7%; }
-  .guest-card-mark { width: 260px; }
+  .guest-card-mark { width: min(360px, 100%); }
   .guest-card-copy { grid-column: 1; }
   .booking { padding-block: var(--section-space); gap: 25px; }
   .booking-heading { grid-template-columns: minmax(0, 1fr) 112px; gap: 10px; }
@@ -690,3 +691,9 @@ section[id] { scroll-margin-top: calc(var(--header-h, 90px) - 1px); }
 .price-tax-rates li:last-child { padding-bottom: 0; border-bottom: 0; }
 .price-tax-rates b { color: var(--pine); white-space: nowrap; }
 @media (max-width: 860px) { .price-tax { grid-template-columns: 1fr; } }
+
+/* Handy: weniger Abstand über dem Familienfoto */
+@media (max-width: 760px) {
+  .intro { padding-bottom: 28px; }
+  .about { padding-top: 0; gap: 22px; }
+}
