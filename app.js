@@ -119,7 +119,19 @@ Object.assign(translations.de, {
   contactLabel: "BUCHUNGSANFRAGEN",
   mailTemplateSubject: "Anfrage Chalet Bellheim",
   mailTemplateBody: "Liebes Chalet Bellheim\n\nWir möchten gerne bei euch wohnen und fragen die Verfügbarkeit an:\n\nUnterkunft: Ganzes Chalet / Wiishoru / Schwarznasu\nAnzahl Gäste: x Erwachsene, x Kinder\nZeitraum: von TT.MM.JJJJ bis TT.MM.JJJJ (mindestens 2 Nächte)\n\nIst die Unterkunft in diesem Zeitraum frei?\n\nHerzliche Grüsse\n",
-  minStay: "Mindestaufenthalt: 2 Nächte",
+  minStay: "Mindestaufenthalt: 2 Nächte, über Weihnachten und Neujahr 5 Nächte",
+  seasonLow: "Nebensaison",
+  seasonHigh: "Hochsaison",
+  seasonFriends: "Freundschaftspreis, ganzjährig",
+  perWeek: "pro Woche*",
+  weekFootnote: "* Eine Woche = 7 Nächte.",
+  seasonNote: "Hochsaison 2027: Weihnachten und Neujahr (20.12.2026 bis 6.1.2027 und ab 20.12.2027), Sportferien (30.1. bis 28.2.2027), Sommerferien (3.7. bis 22.8.2027) und Herbstferien (25.9. bis 24.10.2027). Die übrige Zeit gilt als Nebensaison. Die Daten richten sich nach den Schulferien der Kantone Zürich, Aargau und Luzern.",
+  friendsActive: "Freundschaftspreise sind aktiv. Schön, dass ihr kommt!",
+  friendsLock: "Freundschaftspreise ausblenden",
+  friendsOpen: "Freunde &amp; Familie",
+  friendsPlaceholder: "Passwort",
+  friendsSubmit: "Freischalten",
+  friendsError: "Das Passwort stimmt leider nicht.",
   upTo: "bis",
   priceTaxSub: "Zusätzlich pro Person und Nacht, bezahlt direkt beim Gastgeber, gerne per TWINT.",
   priceTaxLink: "Was die Gästekarte bietet",
@@ -187,7 +199,6 @@ Object.assign(translations.de, {
   pricesTitle: "Preise",
   pricesStatus: "Preise gelten für die ganze Wohnung, <a href=\"#preis-kurtaxe\">zuzüglich Kurtaxe</a>.",
   perNight: "pro Nacht ab",
-  perWeek: "pro Woche",
   pricesGuests4: "bis 4 Gäste",
   pricesGuests7: "bis 6 Gäste",
   pricesGuests10: "bis 10 Gäste",
@@ -297,7 +308,19 @@ Object.assign(translations.en, {
   contactLabel: "BOOKING ENQUIRIES",
   mailTemplateSubject: "Enquiry Chalet Bellheim",
   mailTemplateBody: "Dear Chalet Bellheim\n\nWe would love to stay with you and would like to check availability:\n\nAccommodation: whole chalet / Wiishoru / Schwarznasu\nNumber of guests: x adults, x children\nDates: from DD.MM.YYYY to DD.MM.YYYY (minimum 2 nights)\n\nIs the accommodation available for these dates?\n\nKind regards\n",
-  minStay: "Minimum stay: 2 nights",
+  minStay: "Minimum stay: 2 nights, 5 nights over Christmas and New Year",
+  seasonLow: "Low season",
+  seasonHigh: "High season",
+  seasonFriends: "Friends price, all year",
+  perWeek: "per week*",
+  weekFootnote: "* One week = 7 nights.",
+  seasonNote: "High season 2027: Christmas and New Year (20 Dec 2026 to 6 Jan 2027 and from 20 Dec 2027), ski holidays (30 Jan to 28 Feb 2027), summer holidays (3 Jul to 22 Aug 2027) and autumn holidays (25 Sep to 24 Oct 2027). All other dates are low season. The dates follow the school holidays of the cantons of Zurich, Aargau and Lucerne.",
+  friendsActive: "Friends prices are active. Lovely that you are coming!",
+  friendsLock: "Hide friends prices",
+  friendsOpen: "Friends &amp; family",
+  friendsPlaceholder: "Password",
+  friendsSubmit: "Unlock",
+  friendsError: "Sorry, that password is not correct.",
   upTo: "up to",
   priceTaxSub: "Additional per person and night, paid directly to the host, preferably via TWINT.",
   priceTaxLink: "What the guest card offers",
@@ -365,7 +388,6 @@ Object.assign(translations.en, {
   pricesTitle: "Prices",
   pricesStatus: "Prices apply to the whole apartment, <a href=\"#preis-kurtaxe\">plus tourist tax</a>.",
   perNight: "per night from",
-  perWeek: "per week",
   pricesGuests4: "up to 4 guests",
   pricesGuests7: "up to 6 guests",
   pricesGuests10: "up to 10 guests",
@@ -475,7 +497,19 @@ Object.assign(translations.nl, {
   contactLabel: "BOEKINGSAANVRAGEN",
   mailTemplateSubject: "Aanvraag Chalet Bellheim",
   mailTemplateBody: "Beste Chalet Bellheim\n\nWe zouden graag bij jullie verblijven en willen de beschikbaarheid navragen:\n\nAccommodatie: hele chalet / Wiishoru / Schwarznasu\nAantal gasten: x volwassenen, x kinderen\nPeriode: van DD.MM.JJJJ tot DD.MM.JJJJ (minimaal 2 nachten)\n\nIs de accommodatie in deze periode beschikbaar?\n\nHartelijke groet\n",
-  minStay: "Minimaal verblijf: 2 nachten",
+  minStay: "Minimaal verblijf: 2 nachten, rond Kerst en Oud en Nieuw 5 nachten",
+  seasonLow: "Laagseizoen",
+  seasonHigh: "Hoogseizoen",
+  seasonFriends: "Vriendenprijs, het hele jaar",
+  perWeek: "per week*",
+  weekFootnote: "* Eén week = 7 nachten.",
+  seasonNote: "Hoogseizoen 2027: Kerst en Oud en Nieuw (20.12.2026 tot 6.1.2027 en vanaf 20.12.2027), skivakantie (30.1. tot 28.2.2027), zomervakantie (3.7. tot 22.8.2027) en herfstvakantie (25.9. tot 24.10.2027). De overige tijd is laagseizoen. De data volgen de schoolvakanties van de kantons Zürich, Aargau en Luzern.",
+  friendsActive: "Vriendenprijzen zijn actief. Fijn dat jullie komen!",
+  friendsLock: "Vriendenprijzen verbergen",
+  friendsOpen: "Vrienden &amp; familie",
+  friendsPlaceholder: "Wachtwoord",
+  friendsSubmit: "Ontgrendelen",
+  friendsError: "Het wachtwoord klopt helaas niet.",
   upTo: "tot",
   priceTaxSub: "Extra per persoon per nacht, direct te betalen aan de gastheer, graag via TWINT.",
   priceTaxLink: "Wat de gastenkaart biedt",
@@ -543,7 +577,6 @@ Object.assign(translations.nl, {
   pricesTitle: "Prijzen",
   pricesStatus: "Prijzen gelden voor het hele appartement, <a href=\"#preis-kurtaxe\">exclusief toeristenbelasting</a>.",
   perNight: "per nacht vanaf",
-  perWeek: "per week",
   pricesGuests4: "tot 4 gasten",
   pricesGuests7: "tot 6 gasten",
   pricesGuests10: "tot 10 gasten",
@@ -676,6 +709,7 @@ function setLanguage(language) {
   document.querySelectorAll("[data-i18n-aria]").forEach((element) => {
     const translated = translations[selected][element.dataset.i18nAria];
     if (translated) element.setAttribute("aria-label", translated);
+    if (translated && element.matches("input")) element.placeholder = translated;
   });
   const mailSubject = translations[selected].mailTemplateSubject;
   const mailBody = translations[selected].mailTemplateBody;
@@ -693,6 +727,50 @@ if (requestedLanguage && translations[requestedLanguage]) languageSelect.value =
 else if (savedLanguage && translations[savedLanguage]) languageSelect.value = savedLanguage;
 setLanguage(languageSelect.value);
 languageSelect.addEventListener("change", () => setLanguage(languageSelect.value));
+
+// Freunde & Familie: Preise verschlüsselt (AES-256-CBC, Schlüssel per PBKDF2 aus dem Passwort)
+const friendBox = {"salt": "msgCYt0GcRVbIs4xpJFEqQ==", "iv": "DIKNEMlngUBZXkK9GPMSQg==", "data": "4zvD1l5O9f4woIdrxW4o8G/4i20wvmOqFXFH6GbD3fhL2pcTv9/Cb1/kFZXykcoXBD7qENtqeJdycZVwCp+P4nI9wi8vN0suf2ylWS7alDu9+MLZk5JXHxNvxPVDChwI4okh5hLe39y7E6UhGOUq85cNq4AVQh7mn86T270nMK8=", "iter": 150000};
+const friendStoreKey = "bellheim-friends";
+const fromBase64 = (value) => Uint8Array.from(atob(value), (c) => c.charCodeAt(0));
+async function unlockFriends(password) {
+  if (!password || !window.crypto || !window.crypto.subtle) return false;
+  try {
+    const baseKey = await crypto.subtle.importKey("raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveKey"]);
+    const key = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: fromBase64(friendBox.salt), iterations: friendBox.iter, hash: "SHA-256" }, baseKey, { name: "AES-CBC", length: 256 }, false, ["decrypt"]);
+    const plain = await crypto.subtle.decrypt({ name: "AES-CBC", iv: fromBase64(friendBox.iv) }, key, fromBase64(friendBox.data));
+    const prices = JSON.parse(new TextDecoder().decode(plain));
+    if (!prices.ok) return false;
+    document.querySelectorAll("[data-friend]").forEach((element) => { element.textContent = prices[element.dataset.friend] || ""; });
+    document.querySelector("#preise").classList.add("is-friends");
+    localStorage.setItem(friendStoreKey, password);
+    return true;
+  } catch (error) {
+    return false;
+  }
+}
+const friendsForm = document.querySelector("[data-friends-form]");
+if (friendsForm) {
+  const friendsError = document.querySelector("[data-friends-error]");
+  friendsForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const ok = await unlockFriends(friendsForm.elements.pw.value.trim());
+    friendsError.hidden = ok;
+    if (ok) { friendsForm.reset(); friendsForm.closest("details").open = false; }
+  });
+  document.querySelector("[data-friends-lock]").addEventListener("click", () => {
+    localStorage.removeItem(friendStoreKey);
+    document.querySelector("#preise").classList.remove("is-friends");
+  });
+  const params = new URLSearchParams(window.location.search);
+  const linkPassword = params.get("f");
+  if (linkPassword) {
+    params.delete("f");
+    const query = params.toString();
+    history.replaceState(null, "", window.location.pathname + (query ? "?" + query : "") + window.location.hash);
+  }
+  unlockFriends(linkPassword || localStorage.getItem(friendStoreKey));
+}
+
 document.querySelector("#year").textContent = new Date().getFullYear();
 
 // Kopfhöhe für Sprungziele merken und aktiven Abschnitt im Menü markieren

@@ -609,6 +609,35 @@ h2 { margin-bottom: 0; font-size: var(--heading-size); }
 .price-card.is-featured .price-cta { border-color: #fff; color: var(--pine); background: #fff; }
 .price-card.is-featured .price-cta:hover { background: #f1ede4; }
 @media (max-width: 860px) { .price-grid { grid-template-columns: 1fr; } }
+/* Saisonpreise & Freunde */
+.price-seasons { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+.price-season, .price-friend { display: grid; align-content: start; gap: 8px; }
+.price-seasons .price-main, .price-friend .price-main { margin-top: 0; padding-top: 0; border-top: 0; }
+.price-seasons .price-main b { font-size: 26px; }
+.price-seasons .price-week { padding: 8px 10px; line-height: 1.25; }
+.price-seasons .price-week b { font-size: 17px; }
+.season-name { color: var(--clay); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.price-card.is-featured .season-name { color: #efc9a4; }
+.price-friend { margin-top: 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+.price-card.is-featured .price-seasons, .price-card.is-featured .price-friend { border-color: rgba(255,255,255,.22); }
+.price-friend, .price-friend-only, .friends-active { display: none; }
+.prices.is-friends .price-friend { display: grid; }
+.prices.is-friends .price-friend-only { display: block; }
+.prices.is-friends .price-seasons, .prices.is-friends .season-note, .prices.is-friends .friends-unlock { display: none; }
+.prices.is-friends .friends-active { display: block; }
+.week-footnote { margin: 12px 0 0; color: var(--muted); font-size: 11px; }
+.season-note { max-width: 820px; margin: 6px 0 0; color: var(--muted); font-size: 12px; }
+.friends-box { margin-top: 10px; font-size: 12px; }
+.friends-active { margin: 6px 0 0; padding: 10px 14px; border-left: 3px solid var(--clay); background: rgba(200,71,47,.07); color: var(--pine); font-weight: 600; }
+.friends-link { padding: 0; border: 0; background: none; color: var(--pine); font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.friends-unlock summary { display: inline; list-style: none; }
+.friends-unlock summary::-webkit-details-marker { display: none; }
+.friends-form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.friends-form input { width: 180px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); font: inherit; }
+.friends-form button { padding: 9px 16px; border: 1px solid var(--pine); border-radius: 4px; color: #fff; background: var(--pine); font: inherit; font-weight: 700; cursor: pointer; }
+.friends-error { color: var(--clay); font-weight: 600; }
+@media (max-width: 400px) { .price-seasons .price-main b { font-size: 22px; } }
+
 .min-stay { display: inline-flex; align-items: center; margin: 0; padding: 6px 12px; border-radius: 999px; background: var(--paper-deep); color: var(--pine); font-size: 12px; font-weight: 700; }
 .prices-intro .min-stay { margin-top: 12px; }
 
