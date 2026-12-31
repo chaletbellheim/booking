@@ -612,6 +612,37 @@ setLanguage(languageSelect.value);
 languageSelect.addEventListener("change", () => setLanguage(languageSelect.value));
 document.querySelector("#year").textContent = new Date().getFullYear();
 
+// Kopfhöhe für Sprungziele merken und aktiven Abschnitt im Menü markieren
+const siteHeader = document.querySelector(".site-header");
+const mainNav = document.querySelector(".main-nav");
+const setHeaderHeight = () => document.documentElement.style.setProperty("--header-h", `${siteHeader.offsetHeight}px`);
+setHeaderHeight();
+window.addEventListener("resize", setHeaderHeight);
+if (mainNav && "IntersectionObserver" in window) {
+  const navLinks = [...mainNav.querySelectorAll('a[href^="#"]')];
+  const navAlias = { region: "erleben", verfuegbarkeit: "anfrage" };
+  let currentSection = null;
+  const markActive = () => {
+    const target = navAlias[currentSection] || currentSection;
+    navLinks.forEach((link) => {
+      const active = link.getAttribute("href") === `#${target}`;
+      link.classList.toggle("is-active", active);
+      if (active) {
+        link.setAttribute("aria-current", "location");
+        if (mainNav.scrollWidth > mainNav.clientWidth) mainNav.scrollTo({ left: link.offsetLeft - (mainNav.clientWidth - link.offsetWidth) / 2, behavior: "smooth" });
+      } else link.removeAttribute("aria-current");
+    });
+  };
+  const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) currentSection = entry.target.id;
+      else if (currentSection === entry.target.id) currentSection = null;
+    });
+    markActive();
+  }, { rootMargin: "-40% 0px -55% 0px" });
+  document.querySelectorAll("main section[id]").forEach((section) => sectionObserver.observe(section));
+}
+
 // Anfrage-Button am Handy: nur zeigen, wenn weder Hero, Anfrage noch Footer sichtbar sind
 const mobileCta = document.querySelector(".mobile-cta");
 if (mobileCta && "IntersectionObserver" in window) {

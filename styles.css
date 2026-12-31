@@ -653,3 +653,22 @@ input, select, textarea, .booking-contact-mail { -webkit-user-select: text; user
 @media (max-width: 760px) { .about { grid-template-columns: 1fr; } .about-photo { max-width: 360px; margin: 0 auto; } }
 .faq-item .faq-link { display: inline-block; margin-top: 8px; color: var(--pine); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 
+/* Navigation: aktiver Abschnitt + kompakter Kopf am Handy */
+section[id] { scroll-margin-top: calc(var(--header-h, 90px) + 8px); }
+.main-nav a.is-active:not(.nav-cta) { color: var(--pine); font-weight: 700; text-decoration: underline; text-decoration-color: var(--clay); text-decoration-thickness: 2px; text-underline-offset: 7px; }
+@media (max-width: 760px) {
+  .site-header { gap: 6px 8px; padding: 8px 4%; }
+  .site-header .wordmark { gap: 8px; }
+  .site-header .wordmark-icon { width: 40px; height: 46px; flex-basis: 40px; }
+  .site-header .brand-name { gap: 1px; }
+  .site-header .brand-name strong { font-size: 19px; }
+  .site-header .brand-kicker { font-size: 7px; }
+  .site-header .brand-location { display: none; }
+  .language-picker select { min-height: 36px; }
+  .main-nav { position: relative; display: flex; flex-wrap: nowrap; gap: 6px; width: auto; margin: 0 -4.4%; padding: 2px 4.4% 3px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .main-nav::-webkit-scrollbar { display: none; }
+  .main-nav a:not(.nav-cta), .main-nav .nav-cta { flex: none; display: inline-flex; align-items: center; min-height: 32px; padding: 6px 13px; border: 1px solid var(--line); border-radius: 999px; font-size: 12.5px; line-height: 1; white-space: nowrap; text-decoration: none; }
+  .main-nav .nav-cta { border-color: var(--pine); }
+  .main-nav a.is-active:not(.nav-cta) { border-color: var(--pine); color: #fff; background: var(--pine); text-decoration: none; }
+  .main-nav .nav-cta.is-active { box-shadow: 0 0 0 2px var(--paper), 0 0 0 3.5px var(--clay); }
+}
