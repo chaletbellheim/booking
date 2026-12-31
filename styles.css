@@ -653,6 +653,7 @@ input, select, textarea, .booking-contact-mail { -webkit-user-select: text; user
 .about-quote small { color: var(--muted); font-size: 12px; }
 @media (max-width: 760px) { .about { grid-template-columns: 1fr; } .about-photo { max-width: 360px; margin: 0 auto; } }
 .faq-item .faq-link { display: inline-block; margin-top: 8px; color: var(--pine); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.faq-item .faq-link + .faq-link { margin-left: 16px; }
 
 /* Navigation: aktiver Abschnitt + kompakter Kopf am Handy */
 section[id] { scroll-margin-top: calc(var(--header-h, 90px) - 1px); }
@@ -696,4 +697,18 @@ section[id] { scroll-margin-top: calc(var(--header-h, 90px) - 1px); }
 @media (max-width: 760px) {
   .intro { padding-bottom: 28px; }
   .about { padding-top: 0; gap: 22px; }
+}
+
+/* Handy: Hero kompakt, damit Titel, Buttons und alle 8 Symbole auf einen Blick sichtbar sind */
+@media (max-width: 760px) {
+  .hero-image { height: clamp(150px, 40vw, 280px); }
+  .hero-copy { width: 86%; margin: 18px 0 16px 7%; }
+  .hero h1 { margin-bottom: 8px; font-size: 30px; }
+  .hero h1 br { display: none; }
+  .hero-intro { margin-bottom: 14px; font-size: 13px; line-height: 1.5; }
+  .hero-actions { flex-wrap: nowrap; gap: 8px; }
+  .hero-actions .button { flex: 1 1 0; min-width: 0; min-height: 42px; justify-content: center; gap: 6px; padding: 0 8px; font-size: 11.5px; line-height: 1.2; text-align: center; }
+  .quick-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 12px; hyphens: manual; overflow-wrap: normal; padding: 14px 0 16px; font-size: 10.5px; line-height: 1.2; text-align: center; }
+  .quick-facts li { flex-direction: column; justify-content: flex-start; gap: 5px; }
+  .quick-facts svg { width: 22px; height: 22px; }
 }
