@@ -672,3 +672,10 @@ section[id] { scroll-margin-top: calc(var(--header-h, 90px) + 8px); }
   .main-nav a.is-active:not(.nav-cta) { border-color: var(--pine); color: #fff; background: var(--pine); text-decoration: none; }
   .main-nav .nav-cta.is-active { box-shadow: 0 0 0 2px var(--paper), 0 0 0 3.5px var(--clay); }
 }
+
+/* Handy: Menü passt auf eine Zeile, alle Reiter sichtbar */
+@media (max-width: 760px) {
+  .main-nav { justify-content: space-between; gap: 4px; margin: 0; padding: 2px 0 3px; }
+  .main-nav a:not(.nav-cta), .main-nav .nav-cta { flex: 1 1 auto; justify-content: center; min-height: 30px; padding: 5px 4px; font-size: clamp(10px, 2.95vw, 12px); }
+  html:lang(nl) .main-nav a:not(.nav-cta), html:lang(nl) .main-nav .nav-cta { font-size: clamp(9px, 2.6vw, 11.5px); padding-inline: 3px; }
+}
