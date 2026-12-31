@@ -577,8 +577,8 @@ h2 { margin-bottom: 0; font-size: var(--heading-size); }
   .hero-copy { width: 86%; }
   .price-row { gap: 17px; }
   .date-row { gap: 6px; }
-  .booking-heading { grid-template-columns: minmax(0, 1fr); }
-  .booking-emblem { width: 160px; height: auto; margin-top: 8px; }
+  .booking-heading { grid-template-columns: minmax(0, 1fr) 78px; gap: 10px; }
+  .booking-emblem { width: 78px; height: auto; margin-top: 0; }
 }
 
 .prices { padding-block: var(--section-space); }
@@ -775,4 +775,11 @@ section[id] { scroll-margin-top: calc(var(--header-h, 90px) - 1px); }
   .quick-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 12px; hyphens: manual; overflow-wrap: normal; padding: 14px 0 16px; font-size: 10.5px; line-height: 1.2; text-align: center; }
   .quick-facts li { flex-direction: column; justify-content: flex-start; gap: 5px; }
   .quick-facts svg { width: 22px; height: 22px; }
+}
+
+/* Handy: Anfrage-Abschnitt kompakter */
+@media (max-width: 760px) {
+  .booking { padding-top: 28px; gap: 22px; }
+  .booking-heading h2 { margin-bottom: 0; }
+  .booking-copy .booking-contact { margin-top: 14px; }
 }
