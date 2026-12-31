@@ -628,7 +628,8 @@ const photoGalleryImages = {
     "Fotos/web/Wiishoru/file_000000001c209210a61d79b147407a56.jpg",
     "Fotos/web/Wiishoru/file_0000000096809210813cfcc324dbe181.jpg",
     "Fotos/web/Wiishoru/file_00000000f83492109632cda7aa8ae02f.jpg",
-    "Fotos/web/Wiishoru/file_00000000bf4c9210bae16955601c79d8.jpg"
+    "Fotos/web/Wiishoru/file_00000000bf4c9210bae16955601c79d8.jpg",
+    "Fotos/web/Wiishoru/file_0000000070bc9210a1ed707fb68193e7.jpg"
   ],
   bailey: [
     "Fotos/schwarznasa-schiefertafel.jpg",
