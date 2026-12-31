@@ -4,12 +4,12 @@ const translations = {
     navApartments: "Unterkünfte", navExplore: "Erleben", navLocation: "Lage", navRequest: "Kontakt", languageLabel: "Sprache wählen",
     heroEyebrow: "RIED · BELLWALD · WALLIS", heroTitle: "Ein Platz<br>über dem Tal.", heroIntro: "Zwei gemütliche Wohnungen. Ein weiter Blick auf die Walliser Viertausender. Und Zeit, einfach hier zu sein.", heroButton: "Das Chalet entdecken", heroCaption: "CHALET BELLHEIM · BELLWALD-RIED",
     introEyebrow: "ZWEI WOHNUNGEN · EIN CHALET", introTitle: "Bergzeit, ganz<br>nach eurem Rhythmus.", introBody: "Im Weiler Ried, oberhalb von Bellwald, wartet ein Stück Wallis zum Ankommen. Das Chalet Bellheim lässt sich als ganzes Haus mit beiden Wohnungen mieten oder ganz flexibel einzeln: oben die grosszügige Wiisshoru, unten die behagliche Schwarznasa.", introLink: "Die Wohnungen vergleichen",
-    apartmentsEyebrow: "ANKOMMEN & WOHLFÜHLEN", apartmentsTitle: "Zwei Wohnungen.<br>Dein Bergzuhause.", apartmentsNote: "Gemeinsam reisen, mit Freunden teilen oder ganz für sich sein: Beide Wohnungen können einzeln oder zusammen gebucht werden.", upperApartment: "OBERGESCHOSS", groundFloor: "ERDGESCHOSS", guests: "Gäste", belalpDescription: "Licht, Holz und ein grosszügiger Blick. Mit offener Galerie für lange Abende und zusätzliche Schlafplätze.", belalpBeds: "2 Schlafzimmer + offene Galerie", sharedFeatures: "Küche · Dusche/WC · WLAN · Waschmaschine", belalpOutdoor: "Rundum-Balkon mit Weisshornblick", baileyDescription: "Ein behaglicher Rückzugsort für Familien und kleine Gruppen, mit Gartensitzplatz und freiem Blick in die Berge.", baileyBeds: "2 Schlafzimmer: Doppelbett & Etagenbett", baileyOutdoor: "Gartensitzplatz mit Weisshornblick", 
+    apartmentsEyebrow: "ANKOMMEN & WOHLFÜHLEN", apartmentsTitle: "Zwei Wohnungen.<br>Dein Bergzuhause.", apartmentsNote: "Gemeinsam reisen, mit Freunden teilen oder ganz für sich sein: Beide Wohnungen können einzeln oder zusammen gebucht werden.", upperApartment: "OBERGESCHOSS", groundFloor: "ERDGESCHOSS", guests: "Gäste", belalpDescription: "Licht, Holz und ein grosszügiger Blick. Mit offener Galerie für lange Abende und zusätzliche Schlafplätze.", belalpBeds: "1 Doppelbett · 2 Einzelbetten · Galerie mit 2 weiteren Schlafplätzen", sharedFeatures: "Küche · Dusche/WC · WLAN · Waschmaschine", belalpFeatures: "Küche · Kaminofen · Dusche/WC · WLAN · Waschmaschine in der Waschküche", belalpOutdoor: "Balkon mit Weisshornblick", baileyDescription: "Ein behaglicher Rückzugsort für Familien und kleine Gruppen, mit Gartensitzplatz und freiem Blick in die Berge.", baileyBeds: "2 Schlafzimmer: Doppelbett & Etagenbett", baileyOutdoor: "Gartensitzplatz mit Weisshornblick", 
     viewEyebrow: "DRAUSSEN DIE BERGE · DRINNEN DAS ZUHAUSE", viewTitle: "Der schönste<br>Platz am Tisch?", viewBody: "Vielleicht direkt am Fenster. Vielleicht draussen auf der Terrasse. Der Blick ins Tal und hinüber zum Weisshorn ist immer dabei.",
     experienceEyebrow: "ZU JEDER JAHRESZEIT", experienceTitle: "Ein Tal voller<br>guter Gründe.", experienceIntro: "Bellwald ist klein genug zum Durchatmen und gross genug für jeden Tag ein neues Draußen.", summerTag: "SOMMER", summerTitle: "Wege, Trails<br>& Weitblick.", summerBody: "Wanderwege direkt vor der Tür, der Bikepark Bellwald, Spielplätze und Ausflüge in die Aletsch Arena. Das Goms lockt mit Langlauf, das Wallis mit endlosen Gipfeln.", summerLink: "Sommer in Bellwald", winterTag: "WINTER", winterTitle: "Schnee vor der Tür.<br>Ruhe danach.", winterBody: "Familienfreundliche Pisten, Skischule und Winterwanderwege in Bellwald. Langlaufloipen im Goms und weitere Walliser Skigebiete sind schöne Ziele für einen Tagesausflug.", winterLink: "Winter in Bellwald", daytripsEyebrow: "GUTE ZIELE FÜR EINEN TAGESAUSFLUG", aletschTime: "Fiesch ca. 15 Min. mit dem Auto, weiter mit der Bergbahn", gomsTime: "je nach Loipe ca. 25–40 Min. mit dem Auto", distantTime: "als Tagesausflug; Fahrzeiten je nach Verkehr und Verbindung",
     locationEyebrow: "OBEN ANKOMMEN. GUT VERBUNDEN SEIN.", locationTitle: "Ein Weiler<br>für sich. Ein Tal<br>voller Wege.", locationBody: "Das Chalet liegt im schönen Weiler Ried oberhalb von Bellwald. Mit dem Auto erreichst du Bellwald und die Talstation in wenigen Minuten. Mit dem Zug fährst du bis Fiesch; von dort geht es mit der Bergbahn hinauf nach Bellwald. Die letzte Strecke nach Ried bitte vorab mit dem aktuellen Fahrplan planen.", timetableLink: "Verbindungen bei der SBB planen", locationCaption: "DER BLICK VON RIED INS TAL",
     guestCardEyebrow: "MEHR WALLIS MIT DER GÄSTEKARTE", guestCardTitle: "Kleine Karte.<br>Mehr Möglichkeiten.", guestCardBody: "Als Übernachtungsgast erhältst du die Bellwald Gästekarte. Sie eröffnet saisonabhängige Vergünstigungen und Angebote in Bellwald und der Region. Welche Leistungen gerade gelten, hängt von Reisezeit und Angebot ab.", guestCardLink: "Aktuelle Gästekarten-Vorteile ansehen",
-    bookingEyebrow: "DEINE AUSZEIT BEGINNT HIER", bookingTitle: "Wann soll’s<br>in die Berge gehen?", arrivalLabel: "Anreise", departureLabel: "Abreise", guestCountLabel: "Gäste", footerLine: "Zwei Wohnungen. Ein Zuhause in den Bergen.", backTop: "Zurück nach oben",
+    bookingEyebrow: "DEINE AUSZEIT BEGINNT HIER", bookingTitle: "Wann soll’s<br>in die Berge gehen?", arrivalLabel: "Anreise", departureLabel: "Abreise", guestCountLabel: "Gäste", footerLine: "Ein Chalet. Zwei Wohnungen. Bellheim", backTop: "Zurück nach oben",
     errorDates: "Bitte wähle gültige An- und Abreisedaten.", 
   },
   en: {
@@ -17,12 +17,12 @@ const translations = {
     navApartments: "Stays", navExplore: "Explore", navLocation: "Location", navRequest: "Contact", languageLabel: "Choose language",
     heroEyebrow: "RIED · BELLWALD · VALAIS", heroTitle: "A place<br>above the valley.", heroIntro: "Two cosy apartments. Wide-open views of the Valais four-thousanders. And time to simply be here.", heroButton: "Discover the chalet", heroCaption: "CHALET BELLHEIM · BELLWALD-RIED",
     introEyebrow: "TWO APARTMENTS · ONE CHALET", introTitle: "Mountain time,<br>your own way.", introBody: "In the hamlet of Ried above Bellwald, a little piece of Valais is waiting for you. Rent Chalet Bellheim as a whole with both apartments, or choose one: spacious Wiisshoru upstairs, cosy Schwarznasa downstairs.", introLink: "Compare the apartments",
-    apartmentsEyebrow: "ARRIVE & FEEL AT HOME", apartmentsTitle: "Two apartments.<br>Your mountain home.", apartmentsNote: "Travel together, share with friends or enjoy your own space: rent either apartment separately or book both together.", upperApartment: "UPPER FLOOR", groundFloor: "GROUND FLOOR", guests: "guests", belalpDescription: "Light, timber and generous views, with an open loft for slow evenings and extra sleeping space.", belalpBeds: "2 bedrooms + open loft", sharedFeatures: "Kitchen · shower/WC · Wi-Fi · washing machine", belalpOutdoor: "Wraparound balcony with Weisshorn views", baileyDescription: "A welcoming hideaway for families and small groups, with a garden terrace and open mountain views.", baileyBeds: "2 bedrooms: double bed & bunk bed", baileyOutdoor: "Garden terrace with Weisshorn views", 
+    apartmentsEyebrow: "ARRIVE & FEEL AT HOME", apartmentsTitle: "Two apartments.<br>Your mountain home.", apartmentsNote: "Travel together, share with friends or enjoy your own space: rent either apartment separately or book both together.", upperApartment: "UPPER FLOOR", groundFloor: "GROUND FLOOR", guests: "guests", belalpDescription: "Light, timber and generous views, with an open loft for slow evenings and extra sleeping space.", belalpBeds: "1 double bed · 2 single beds · loft with 2 extra sleeping spaces", sharedFeatures: "Kitchen · shower/WC · Wi-Fi · washing machine", belalpFeatures: "Kitchen · wood-burning stove · shower/WC · Wi-Fi · washing machine in the laundry room", belalpOutdoor: "Balcony with Weisshorn views", baileyDescription: "A welcoming hideaway for families and small groups, with a garden terrace and open mountain views.", baileyBeds: "2 bedrooms: double bed & bunk bed", baileyOutdoor: "Garden terrace with Weisshorn views", 
     viewEyebrow: "MOUNTAINS OUTSIDE · HOME INSIDE", viewTitle: "The best seat<br>in the house?", viewBody: "Perhaps by the window. Perhaps outside on the terrace. The valley and the Weisshorn are always in view.",
     experienceEyebrow: "A PLACE FOR EVERY SEASON", experienceTitle: "A valley full<br>of good reasons.", experienceIntro: "Bellwald is small enough to slow down and full of new places to discover each day.", summerTag: "SUMMER", summerTitle: "Trails, paths<br>& far horizons.", summerBody: "Walking trails begin nearby. Explore the Bellwald bike park, playgrounds and the Aletsch Arena. The Goms is made for cross-country skiing; the Valais for mountain days.", summerLink: "Summer in Bellwald", winterTag: "WINTER", winterTitle: "Snow outside.<br>Peace within.", winterBody: "Family-friendly slopes, a ski school and winter walks in Bellwald. The Goms cross-country trails and other Valais ski areas make lovely day trips.", winterLink: "Winter in Bellwald", daytripsEyebrow: "IDEAS FOR A DAY OUT", aletschTime: "Fiesch approx. 15 min by car, then continue by mountain railway", gomsTime: "approx. 25–40 min by car, depending on the trail", distantTime: "possible day trips; travel times depend on traffic and connections",
     locationEyebrow: "A MOUNTAIN HAMLET, WELL CONNECTED", locationTitle: "A hamlet<br>of its own. A valley<br>of possibilities.", locationBody: "The chalet is in the lovely hamlet of Ried above Bellwald. By car, Bellwald and the cable-car station are just a few minutes away. By train, travel to Fiesch and continue up to Bellwald by mountain railway. Please check the current timetable for the last leg to Ried.", timetableLink: "Plan your journey with SBB", locationCaption: "THE VIEW FROM RIED",
     guestCardEyebrow: "MORE VALAIS WITH THE GUEST CARD", guestCardTitle: "A little card.<br>More to explore.", guestCardBody: "Overnight guests receive the Bellwald Guest Card, with seasonal discounts and offers in Bellwald and the surrounding region. Benefits vary depending on the season and current programme.", guestCardLink: "See current Guest Card benefits",
-    bookingEyebrow: "YOUR MOUNTAIN BREAK STARTS HERE", bookingTitle: "When are you<br>heading to the mountains?", arrivalLabel: "Check-in", departureLabel: "Check-out", guestCountLabel: "Guests", footerLine: "Two apartments. One home in the mountains.", backTop: "Back to top",
+    bookingEyebrow: "YOUR MOUNTAIN BREAK STARTS HERE", bookingTitle: "When are you<br>heading to the mountains?", arrivalLabel: "Check-in", departureLabel: "Check-out", guestCountLabel: "Guests", footerLine: "One chalet. Two apartments. Bellheim", backTop: "Back to top",
     errorDates: "Please choose valid arrival and departure dates.", 
   },
   nl: {
@@ -30,12 +30,12 @@ const translations = {
     navApartments: "Accommodaties", navExplore: "Ontdekken", navLocation: "Locatie", navRequest: "Contact", languageLabel: "Kies taal",
     heroEyebrow: "RIED · BELLWALD · WALLIS", heroTitle: "Een plek<br>boven het dal.", heroIntro: "Twee gezellige appartementen. Uitzicht op de vierduizenders van Wallis. En alle tijd om hier te zijn.", heroButton: "Ontdek het chalet", heroCaption: "CHALET BELLHEIM · BELLWALD-RIED",
     introEyebrow: "TWEE APPARTEMENTEN · ÉÉN CHALET", introTitle: "Bergtijd,<br>op jullie manier.", introBody: "In het gehucht Ried, boven Bellwald, wacht een stukje Wallis om tot rust te komen. Huur Chalet Bellheim als geheel met beide appartementen, of kies er één: het ruime Wiisshoru boven, het knusse Schwarznasa beneden.", introLink: "Vergelijk de appartementen",
-    apartmentsEyebrow: "AANKOMEN & JE THUIS VOELEN", apartmentsTitle: "Twee appartementen.<br>Jouw berghuis.", apartmentsNote: "Samen reizen, delen met vrienden of lekker op jezelf: huur één appartement of boek ze allebei.", upperApartment: "BOVENVERDIEPING", groundFloor: "BEGANE GROND", guests: "gasten", belalpDescription: "Licht, hout en een weids uitzicht. Met een open vide voor lange avonden en extra slaapplaatsen.", belalpBeds: "2 slaapkamers + open vide", sharedFeatures: "Keuken · douche/toilet · wifi · wasmachine", belalpOutdoor: "Rondom balkon met uitzicht op de Weisshorn", baileyDescription: "Een gezellig toevluchtsoord voor gezinnen en kleine groepen, met een tuinterras en vrij uitzicht op de bergen.", baileyBeds: "2 slaapkamers: tweepersoonsbed & stapelbed", baileyOutdoor: "Tuinterras met uitzicht op de Weisshorn", 
+    apartmentsEyebrow: "AANKOMEN & JE THUIS VOELEN", apartmentsTitle: "Twee appartementen.<br>Jouw berghuis.", apartmentsNote: "Samen reizen, delen met vrienden of lekker op jezelf: huur één appartement of boek ze allebei.", upperApartment: "BOVENVERDIEPING", groundFloor: "BEGANE GROND", guests: "gasten", belalpDescription: "Licht, hout en een weids uitzicht. Met een open vide voor lange avonden en extra slaapplaatsen.", belalpBeds: "1 tweepersoonsbed · 2 eenpersoonsbedden · vide met 2 extra slaapplaatsen", sharedFeatures: "Keuken · douche/toilet · wifi · wasmachine", belalpFeatures: "Keuken · houtkachel · douche/toilet · wifi · wasmachine in de wasruimte", belalpOutdoor: "Balkon met uitzicht op de Weisshorn", baileyDescription: "Een gezellig toevluchtsoord voor gezinnen en kleine groepen, met een tuinterras en vrij uitzicht op de bergen.", baileyBeds: "2 slaapkamers: tweepersoonsbed & stapelbed", baileyOutdoor: "Tuinterras met uitzicht op de Weisshorn", 
     viewEyebrow: "BUITEN DE BERGEN · BINNEN JE THUIS", viewTitle: "De mooiste plek<br>aan tafel?", viewBody: "Misschien bij het raam. Misschien buiten op het terras. Het uitzicht op het dal en de Weisshorn is er altijd.",
     experienceEyebrow: "ELK SEIZOEN ZIJN EIGEN SFEER", experienceTitle: "Een dal vol<br>goede redenen.", experienceIntro: "Bellwald is klein genoeg om op adem te komen en groot genoeg voor elke dag iets nieuws.", summerTag: "ZOMER", summerTitle: "Paden, trails<br>& vergezichten.", summerBody: "Wandelroutes vlakbij, het bikepark van Bellwald, speeltuinen en uitstapjes naar de Aletsch Arena. Het Goms nodigt uit tot langlaufen; Wallis tot eindeloze bergtochten.", summerLink: "Zomer in Bellwald", winterTag: "WINTER", winterTitle: "Sneeuw voor de deur.<br>Rust daarna.", winterBody: "Gezinsvriendelijke pistes, skischool en winterwandelroutes in Bellwald. De langlaufroutes in het Goms en andere skigebieden in Wallis zijn mooie dagtrips.", winterLink: "Winter in Bellwald", daytripsEyebrow: "LEUKE IDEEËN VOOR EEN DAGJE UIT", aletschTime: "Fiesch ca. 15 min. met de auto, daarna verder met de bergbaan", gomsTime: "afhankelijk van de loipe ca. 25–40 min. met de auto", distantTime: "geschikt als dagtrip; reistijd afhankelijk van verkeer en verbinding",
     locationEyebrow: "HOOG IN DE BERGEN, GOED BEREIKBAAR", locationTitle: "Een gehucht<br>op zichzelf. Een dal<br>vol mogelijkheden.", locationBody: "Het chalet ligt in het mooie gehucht Ried boven Bellwald. Met de auto zijn Bellwald en het dalstation in een paar minuten bereikbaar. Met de trein reis je naar Fiesch en daarna met de bergbaan omhoog naar Bellwald. Plan het laatste stuk naar Ried vooraf met de actuele dienstregeling.", timetableLink: "Plan je reis met SBB", locationCaption: "HET UITZICHT VANUIT RIED",
     guestCardEyebrow: "MEER WALLIS MET DE GASTENKAART", guestCardTitle: "Een kleine kaart.<br>Meer te ontdekken.", guestCardBody: "Als overnachtende gast ontvang je de Bellwald Gästekarte, met seizoensgebonden kortingen en aanbiedingen in Bellwald en de regio. De voordelen hangen af van het seizoen en het actuele aanbod.", guestCardLink: "Bekijk de actuele voordelen van de Gästekarte",
-    bookingEyebrow: "JE BERGVAKANTIE BEGINT HIER", bookingTitle: "Wanneer gaan jullie<br>de bergen in?", arrivalLabel: "Aankomst", departureLabel: "Vertrek", guestCountLabel: "Gasten", footerLine: "Twee appartementen. Eén thuis in de bergen.", backTop: "Terug naar boven",
+    bookingEyebrow: "JE BERGVAKANTIE BEGINT HIER", bookingTitle: "Wanneer gaan jullie<br>de bergen in?", arrivalLabel: "Aankomst", departureLabel: "Vertrek", guestCountLabel: "Gasten", footerLine: "Eén chalet. Twee appartementen. Bellheim", backTop: "Terug naar boven",
     errorDates: "Kies geldige aankomst- en vertrekdata.", 
   }
 };
@@ -43,7 +43,7 @@ const translations = {
 Object.assign(translations.de, {
   locationEyebrow: "BELLWALD-RIED",
   locationTitle: "Ruhig gelegen.<br>Gut verbunden.",
-  locationBody: "Ein Rückzugsort im Weiler Ried. Bellwald und die Talstation sind wenige Autominuten entfernt. Mit dem ÖV: via Fürgangen und Bellwaldbahn nach Bellwald.",
+  locationBody: "Ein Rückzugsort im Weiler Ried. Bellwald und die Talstation sind ein kurzer Spaziergang entfernt. Mit dem ÖV: via Fürgangen und Bellwaldbahn nach Bellwald.",
   locationCaption: "BELLHEIM IN RIED",
   mapAlt: "Schweizer Karte mit Bellwald im Oberwallis",
   accessTitle: "Anreise nach Bellwald",
@@ -70,31 +70,102 @@ Object.assign(translations.de, {
   winterMapLink: "Interaktiver Pistenplan",
   apartmentsEyebrow: "ZWEI CHARAKTERE · EIN ZUHAUSE",
   apartmentsTitle: "Wiisshoru & Schwarznasa.<br>Einzeln. Oder zusammen.",
-  apartmentsNote: "Ein ganzes Chalet für gemeinsame Ferien oder eine Wohnung ganz für euch: Ihr entscheidet, wie viel Bellheim zu eurer Auszeit passt.",
+  apartmentsNote: "Ein ganzes Chalet für gemeinsame Ferien oder eine Wohnung ganz für euch.",
   introEyebrow: "EIN CHALET · ZWEI WOHNUNGEN · BELLHEIM",
   introTitle: "Zusammen sein.<br>Raum für dich.",
-  introBody: "Im schönen Weiler Ried bei Bellwald liegt das Bellheim: ein Chalet, das verbindet und Freiraum lässt. Mit Familie und Freunden das ganze Haus geniessen, als Paar ankommen oder alleine durchatmen. Wiisshoru im Obergeschoss, Schwarznasa im Erdgeschoss. Beide Wohnungen sind einzeln oder zusammen buchbar.",
+  introBody: "Im schönen Weiler Ried bei Bellwald liegt unser Bellheim: ein Chalet, das verbindet und Freiraum lässt. Mit Familie und Freunden das ganze Haus geniessen, als Paar ankommen oder alleine durchatmen. Wiisshoru im Obergeschoss, Schwarznasa im Erdgeschoss. Beide Wohnungen sind einzeln oder zusammen buchbar.",
   heroEyebrow: "BELLWALD · WALLIS · SCHWEIZ",
   heroTitle: "Bock auf<br>Bergzeit?",
   slogan: "Bock auf Bergzeit?",
   heroIntro: "Ein Chalet. Zwei Wohnungen. Für Familien und Freunde, zu zweit oder ganz für dich. Willkommen im Bellheim.",
-  togetherTitle: "Mit euren Lieblingsmenschen",
+  togetherTitle: "Mit deinen Lieblingsmenschen",
   togetherBody: "Das ganze Chalet für Familie und Freunde. Bis zu 10 Gäste, zwei Wohnungen und Zeit füreinander.",
   ownSpaceTitle: "Zu zweit. Oder nur für dich.",
   ownSpaceBody: "Eine Wohnung als eigener Rückzugsort. Für Paarzeit, freie Gedanken und Bergtage im eigenen Tempo.",
   rootsTitle: "Ein Stück Wallis",
-  rootsBody: "Wiisshoru trifft Schwarznasa: inspiriert vom Weisshorn und dem Walliser Schwarznasenschaf. Bodenständig und behaglich.",
+  rootsBody: "Wiisshoru trifft Schwarznasa: inspiriert vom Viertausender Weisshorn (4506 m) und dem Walliser Schwarznasenschaf. Bodenständig und behaglich.",
   belalpDescription: "Benannt nach dem Weisshorn: Licht, Holz und ein weiter Blick. Die Wohnung im Obergeschoss bietet mit ihrer offenen Galerie Platz für gemeinsame Bergtage.",
   baileyDescription: "Ein Name wie das Walliser Schwarznasenschaf: eigenständig und voller Charme. Die behagliche Wohnung im Erdgeschoss mit Gartensitzplatz, zum Ankommen und Durchatmen.",
   combinedSubtitle: "Wiisshoru + Schwarznasa · bis zu 10 Gäste",
 
-  footerLine: "Ein Chalet. Zwei Wohnungen. Bock auf Bergzeit?",
+  footerLine: "Ein Chalet. Zwei Wohnungen. Bellheim",
   galleryPrevious: "Vorheriges Bild",
   galleryNext: "Nächstes Bild",
   experienceTitle: "Zauberhaftes Bellwald",
 
-  guestCardBody: "Als Übernachtungsgäste im Bellheim erhaltet ihr die Bellwald Gästekarte. Sie bietet saisonabhängige Sommer- und Winterleistungen: Im Sommer fahren Gäste kostenlos mit den Bellwalder Sportbahnen (Bikepark und Funsportgeräte ausgenommen); im Winter gehören unter anderem Skibus und Kinderbetreuung dazu. Die aktuellen Leistungen können je nach Saison variieren; die Gastgeber stellen die Karte vor der Anreise bereit.",
+  guestCardBody: "Als Gäste im Bellheim erhaltet ihr die Bellwald Gästekarte: im Sommer gratis Bergbahnen (ohne Bikepark und Funsportgeräte), im Winter unter anderem Skibus und Kinderbetreuung. Die Kurtaxe bezahlt ihr direkt beim Gastgeber, gerne per TWINT.",
   contactLabel: "BUCHUNGSANFRAGEN",
+  mailTemplateSubject: "Anfrage Chalet Bellheim",
+  mailTemplateBody: "Liebes Chalet Bellheim\n\nWir möchten gerne bei euch wohnen und fragen die Verfügbarkeit an:\n\nUnterkunft: Ganzes Chalet / Wiisshoru / Schwarznasa\nAnzahl Gäste: x Erwachsene, x Kinder\nZeitraum: von TT.MM.JJJJ bis TT.MM.JJJJ (mindestens 2 Nächte)\n\nIst die Unterkunft in diesem Zeitraum frei?\n\nHerzliche Grüsse\n",
+  minStay: "Mindestaufenthalt: 2 Nächte",
+  priceFrom: "ab",
+  priceUnitNight: "/ Nacht",
+  perWeekFrom: "pro Woche ab",
+  priceDeal: "7 Nächte zum Preis von 6",
+  priceBeds1: "1 Doppelbett · 2 Etagenbetten",
+  priceBeds2: "1 Doppelbett · 2 Einzelbetten · Galerie",
+  priceBeds3: "Beide Wohnungen zusammen",
+  faqTimesQ: "Wann sind Check-in und Check-out?",
+  faqTimesA: "Check-out bis 11:00 Uhr, Check-in ab 14:00 Uhr.",
+  faqParkQ: "Gibt es Parkplätze?",
+  faqParkA: "Ja, zwei: eine Garagenbox unterhalb des Chalets (ca. 3 Minuten zu Fuss) und ein Tiefgaragenplatz unterhalb des Chalets (ca. 7 Minuten zu Fuss).",
+  faqDogQ: "Darf mein Hund mitkommen?",
+  faqDogA: "Hunde auf Anfrage. Da es in unserer Familie Allergiker gibt, sprechen wir das gerne vorher mit euch ab.",
+  factParking: "2 Parkplätze",
+  aboutEyebrow: "ÜBER UNS",
+  aboutTitle: "Hallo, wir sind<br>Fabian, Natalie, Leana und Bailey.",
+  aboutBody1: "Mit dem Wallis verbindet uns seit der Kindheit viel: Wandern in Bellwald, Saas-Fee und Zermatt, Weindegustationen mit Freunden in Turtmann und Visp oder Skitage im grenzüberschreitenden Portes du Soleil.",
+  aboutBody2: "Mit dem Chalet Bellheim ist ein kleiner Traum wahr geworden: ankommen, pausieren, geniessen. Ambrüf, ambrii! Wir möchten die Sonnenseiten des Wallis mit euch teilen.",
+  aboutQuote: "Das Leben ist nicht schwarz oder weiss. Höchstens das Schwarznasenschaf.",
+  aboutQuoteNote: "Die haben uns übrigens schon bei der ersten Besichtigung des Chalets ganz entzückt.",
+  navFaq: "Fragen",
+  heroButton2: "Verfügbarkeit prüfen",
+  factGuests: "Bis 10 Gäste",
+  factApartments: "2 Wohnungen",
+  factLift: "Talstation zu Fuss",
+  factView: "Weisshornblick",
+  factStove: "Kaminofen",
+  factWifi: "WLAN",
+  factNights: "Ab 2 Nächten",
+  regionEyebrow: "AUS DER REGION",
+  regionTitle: "Typisch Wallis.<br>Unsere Tipps.",
+  regionCholeraTitle: "Gommer Cholera",
+  regionCholeraBody: "Der Klassiker aus dem Goms: ein gedeckter Kuchen mit Kartoffeln, Lauch, Äpfeln und Käse. Deftig, süss und salzig zugleich.",
+  regionRacletteTitle: "Raclette & Trockenfleisch",
+  regionRacletteBody: "Walliser Raclettekäse AOP und luftgetrocknetes Fleisch gehören zu jedem Bergabend. Das Raclette-Set steht im Chalet bereit.",
+  regionBreadTitle: "Walliser Roggenbrot",
+  regionBreadBody: "Dunkles, kräftiges Roggenbrot mit AOP-Siegel. Perfekt zu Käse, Trockenfleisch und einem Glas Walliser Wein.",
+  regionWineEyebrow: "UNSER WEINTIPP",
+  regionWineBody: "Die Weinkellerei der Familie Baumann in Turtmann: Degustationen und Kellerführungen auf Voranmeldung, die eigene Rebsorte Mennas und ein Bed & Breakfast am Naturpark Pfyn-Finges.",
+  regionWineLink: "diroso.ch besuchen",
+  faqEyebrow: "GUT ZU WISSEN",
+  faqTitle: "Häufige Fragen",
+  faqMore: "Noch eine Frage? Schreib uns einfach.",
+  faqBedQ: "Was muss ich mitbringen?",
+  faqBedA: "Bitte bringt Bettwäsche, Handtücher und Geschirrtücher selbst mit. Die Betten: Wiisshoru 1 Doppelbett 180 × 200 cm, 2 Einzelbetten 90 × 200 cm und 2 Schlafplätze auf der Galerie. Schwarznasa 1 Doppelbett 160 × 200 cm und 2 Etagenbetten 90 × 200 cm.",
+  faqCleanQ: "Wer macht die Endreinigung?",
+  faqCleanA: "Die Reinigung macht ihr selbst. Bitte plant am Abreisetag etwas Zeit ein: staubsaugen, Bad und Toiletten putzen, Oberflächen reinigen und den Kühlschrank ausräumen. Staubsauger und Putzsachen sind vorhanden.",
+  faqStayQ: "Gibt es einen Mindestaufenthalt?",
+  faqStayA: "Ja, mindestens 2 Nächte. Beide Wohnungen sind einzeln oder zusammen als ganzes Chalet buchbar.",
+  faqTaxQ: "Wie funktionieren Check-in und Kurtaxe?",
+  faqTaxA: "Vor der Anreise füllt ihr einen kurzen Online-Pre-Check-in aus, den Link erhaltet ihr von uns. Danach kommt die Bellwald Gästekarte per E-Mail. Die Kurtaxe (CHF 5.80 ab 16 Jahren, CHF 2.90 von 6 bis 15 Jahren, Kinder unter 6 gratis) bezahlt ihr direkt beim Gastgeber, gerne per TWINT. <a class=\"faq-link\" href=\"Fotos/Chalet_Bellheim_Gaestemappe.pdf\" target=\"_blank\" rel=\"noopener\">Gästemappe herunterladen (PDF) ↗</a>",
+  faqKidsQ: "Ist das Chalet kinderfreundlich?",
+  faqKidsA: "Sehr. Es gibt einen IKEA-Hochstuhl, zwei Bobs für den Schnee und in der Wiisshoru eine Galerie mit Spielzimmer und Spielsachen. Im Winter bietet die Gästekarte unter anderem Kinderbetreuung.",
+  availabilityEyebrow: "FREI ODER BELEGT?",
+  availabilityTitle: "Verfügbarkeit",
+  availabilityBody: "Markiert sind die belegten Nächte. An einem Abreisetag ist eine neue Anreise möglich. Für das ganze Chalet müssen beide Wohnungen frei sein.",
+  footerGuestbook: "Gästemappe (PDF)",
+  postcardGreeting: "Grüsse aus",
+  postcardSub: "Wallis · Schweiz · 1560 m",
+  navPrices: "Preise",
+  pricesTitle: "Preise",
+  pricesStatus: "Preise für die ganze Wohnung, zuzüglich Kurtaxe.",
+  perNight: "pro Nacht ab",
+  perWeek: "pro Woche",
+  pricesGuests4: "bis 4 Gäste",
+  pricesGuests7: "6 Gäste",
+  pricesGuests10: "bis 10 Gäste",
+  combinedStory: "🍀 Offiziell ist unser Chalet noch unter dem Namen «Klaver Vier» eingetragen, niederländisch für das vierblättrige Kleeblatt. Für uns ein schönes Zeichen: Wer hier ankommt, hat sein «Gommer Glück» gefunden.",
   info_infoNav: "Gästeinfo",
   kurtaxeTitle: "Kurtaxe inkl. Gästekarte",
   kurtaxeSub: "Pro Person und Nacht, Ferienwohnungen",
@@ -124,7 +195,7 @@ Object.assign(translations.de, {
 Object.assign(translations.en, {
   locationEyebrow: "BELLWALD-RIED",
   locationTitle: "Peaceful setting.<br>Well connected.",
-  locationBody: "Your retreat in the hamlet of Ried, a few minutes by car from Bellwald and the cable-car station. By public transport: via Fürgangen and the Bellwald cable car to Bellwald.",
+  locationBody: "Your retreat in the hamlet of Ried, a short walk from Bellwald and the cable-car station. By public transport: via Fürgangen and the Bellwald cable car to Bellwald.",
   locationCaption: "YOUR BELLHEIM IN RIED",
   mapAlt: "Map of Switzerland with Bellwald in Upper Valais",
   accessTitle: "Getting to Bellwald",
@@ -151,10 +222,10 @@ Object.assign(translations.en, {
   winterMapLink: "Interactive piste map",
   apartmentsEyebrow: "TWO CHARACTERS · ONE HOME",
   apartmentsTitle: "Wiisshoru & Schwarznasa.<br>Separately. Or together.",
-  apartmentsNote: "A whole chalet for shared holidays or an apartment all to yourselves: choose the Bellheim stay that suits you.",
+  apartmentsNote: "A whole chalet for shared holidays or an apartment all to yourselves.",
   introEyebrow: "ONE CHALET · TWO APARTMENTS · YOUR BELLHEIM",
   introTitle: "Time together.<br>Space for yourself.",
-  introBody: "In the beautiful hamlet of Ried near Bellwald, Bellheim brings you together while leaving room for yourself. Enjoy the whole chalet with family and friends, settle in as a couple or unwind on your own. Wiisshoru upstairs and Schwarznasa downstairs can be booked separately or together.",
+  introBody: "In the beautiful hamlet of Ried near Bellwald, our Bellheim brings you together while leaving room for yourself. Enjoy the whole chalet with family and friends, settle in as a couple or unwind on your own. Wiisshoru upstairs and Schwarznasa downstairs can be booked separately or together.",
   heroEyebrow: "BELLWALD · VALAIS · SWITZERLAND",
   heroTitle: "Unbaa-lievable<br>mountain views",
   slogan: "Unbaa-lievable mountain views",
@@ -164,18 +235,89 @@ Object.assign(translations.en, {
   ownSpaceTitle: "Just the two of you. Or just you.",
   ownSpaceBody: "An apartment as your own retreat. For time as a couple, a clear mind and mountain days at your own pace.",
   rootsTitle: "A little piece of Valais",
-  rootsBody: "Wiisshoru meets Schwarznasa: inspired by the Weisshorn and the Valais Blacknose sheep. Down to earth and full of warmth.",
+  rootsBody: "Wiisshoru meets Schwarznasa: inspired by the 4,506 m Weisshorn and the Valais Blacknose sheep. Down to earth and full of warmth.",
   belalpDescription: "Named after the Weisshorn: light, timber and wide-open views. The upper-floor apartment with its open loft has room for shared mountain days.",
   baileyDescription: "Named after the Valais Blacknose sheep: full of character and charm. The cosy ground-floor apartment with a garden terrace is a place to settle in and slow down.",
   combinedSubtitle: "Wiisshoru + Schwarznasa · up to 10 guests",
 
-  footerLine: "One chalet. Two apartments. Unbaa-lievable mountain views.",
+  footerLine: "One chalet. Two apartments. Bellheim",
   galleryPrevious: "Previous image",
   galleryNext: "Next image",
   experienceTitle: "Enchanting Bellwald",
 
-  guestCardBody: "Guests staying at Bellheim receive the Bellwald Guest Card. It offers seasonal summer and winter benefits: free use of Bellwald mountain railways in summer (bike park and fun-sport equipment excluded), plus benefits such as the ski bus and childcare in winter. Services vary by season; your host provides the card before arrival.",
+  guestCardBody: "Guests at Bellheim receive the Bellwald Guest Card: free mountain railways in summer (excluding bike park and fun-sport equipment), and in winter the ski bus, childcare and more. The tourist tax is paid directly to your host, ideally via TWINT.",
   contactLabel: "BOOKING ENQUIRIES",
+  mailTemplateSubject: "Enquiry Chalet Bellheim",
+  mailTemplateBody: "Dear Chalet Bellheim\n\nWe would love to stay with you and would like to check availability:\n\nAccommodation: whole chalet / Wiisshoru / Schwarznasa\nNumber of guests: x adults, x children\nDates: from DD.MM.YYYY to DD.MM.YYYY (minimum 2 nights)\n\nIs the accommodation available for these dates?\n\nKind regards\n",
+  minStay: "Minimum stay: 2 nights",
+  priceFrom: "from",
+  priceUnitNight: "/ night",
+  perWeekFrom: "per week from",
+  priceDeal: "7 nights for the price of 6",
+  priceBeds1: "1 double bed · 2 bunk beds",
+  priceBeds2: "1 double bed · 2 single beds · gallery",
+  priceBeds3: "Both apartments together",
+  faqTimesQ: "When are check-in and check-out?",
+  faqTimesA: "Check-out by 11:00, check-in from 14:00.",
+  faqParkQ: "Is there parking?",
+  faqParkA: "Yes, two spaces: a garage box below the chalet (about 3 minutes on foot) and an underground parking space below the chalet (about 7 minutes on foot).",
+  faqDogQ: "Can I bring my dog?",
+  faqDogA: "Dogs on request. As there are allergy sufferers in our family, we would like to discuss this with you beforehand.",
+  factParking: "2 parking spaces",
+  aboutEyebrow: "ABOUT US",
+  aboutTitle: "Hello, we are<br>Fabian, Natalie, Leana and Bailey.",
+  aboutBody1: "We have been connected to Valais since childhood: hiking in Bellwald, Saas-Fee and Zermatt, wine tastings with friends in Turtmann and Visp, or ski days in the cross-border Portes du Soleil.",
+  aboutBody2: "With Chalet Bellheim, a small dream has come true: arrive, pause, enjoy. Ambrüf, ambrii! (Valais German for \"up, down\") We would love to share the sunny side of Valais with you.",
+  aboutQuote: "Life is not black or white. Only the Valais Blacknose sheep is.",
+  aboutQuoteNote: "By the way, they completely charmed us on our very first visit to the chalet.",
+  navFaq: "FAQ",
+  heroButton2: "Check availability",
+  factGuests: "Up to 10 guests",
+  factApartments: "2 apartments",
+  factLift: "Cable car on foot",
+  factView: "Weisshorn view",
+  factStove: "Wood stove",
+  factWifi: "Wi-Fi",
+  factNights: "From 2 nights",
+  regionEyebrow: "FROM THE REGION",
+  regionTitle: "Typically Valais.<br>Our tips.",
+  regionCholeraTitle: "Gommer Cholera",
+  regionCholeraBody: "The classic from the Goms valley: a covered pie with potatoes, leeks, apples and cheese. Hearty, sweet and savoury at once.",
+  regionRacletteTitle: "Raclette & dried meat",
+  regionRacletteBody: "Valais raclette cheese AOP and air-dried meat belong to every mountain evening. A raclette set is ready for you in the chalet.",
+  regionBreadTitle: "Valais rye bread",
+  regionBreadBody: "Dark, hearty rye bread with AOP label. Perfect with cheese, dried meat and a glass of Valais wine.",
+  regionWineEyebrow: "OUR WINE TIP",
+  regionWineBody: "The Baumann family winery in Turtmann: tastings and cellar tours by appointment, their own grape variety Mennas and a bed & breakfast near the Pfyn-Finges nature park.",
+  regionWineLink: "Visit diroso.ch",
+  faqEyebrow: "GOOD TO KNOW",
+  faqTitle: "Frequently asked questions",
+  faqMore: "Another question? Just write to us.",
+  faqBedQ: "What do I need to bring?",
+  faqBedA: "Please bring your own bed linen, towels and tea towels. The beds: Wiisshoru 1 double bed 180 × 200 cm, 2 single beds 90 × 200 cm and 2 sleeping places in the gallery. Schwarznasa 1 double bed 160 × 200 cm and 2 bunk beds 90 × 200 cm.",
+  faqCleanQ: "Who does the final cleaning?",
+  faqCleanA: "You clean the apartment yourselves. Please allow some time on departure day: vacuuming, cleaning bathroom and toilets, wiping surfaces and emptying the fridge. A vacuum cleaner and cleaning supplies are provided.",
+  faqStayQ: "Is there a minimum stay?",
+  faqStayA: "Yes, at least 2 nights. Both apartments can be booked separately or together as the whole chalet.",
+  faqTaxQ: "How do check-in and tourist tax work?",
+  faqTaxA: "Before arrival you fill in a short online pre-check-in; we will send you the link. You then receive the Bellwald guest card by email. The tourist tax (CHF 5.80 from age 16, CHF 2.90 for ages 6 to 15, children under 6 free) is paid directly to the host, preferably via TWINT. <a class=\"faq-link\" href=\"Fotos/Chalet_Bellheim_Gaestemappe.pdf\" target=\"_blank\" rel=\"noopener\">Download the guest folder (PDF) ↗</a>",
+  faqKidsQ: "Is the chalet child-friendly?",
+  faqKidsA: "Very. There is an IKEA high chair, two snow sledges and, in Wiisshoru, a gallery with a playroom and toys. In winter the guest card also includes childcare, among other things.",
+  availabilityEyebrow: "AVAILABLE OR BOOKED?",
+  availabilityTitle: "Availability",
+  availabilityBody: "Marked days are booked nights. A new arrival is possible on a departure day. For the whole chalet, both apartments need to be free.",
+  footerGuestbook: "Guest folder (PDF)",
+  postcardGreeting: "Greetings from",
+  postcardSub: "Valais · Switzerland · 1560 m",
+  navPrices: "Prices",
+  pricesTitle: "Prices",
+  pricesStatus: "Prices for the whole apartment, plus tourist tax.",
+  perNight: "per night from",
+  perWeek: "per week",
+  pricesGuests4: "up to 4 guests",
+  pricesGuests7: "6 guests",
+  pricesGuests10: "up to 10 guests",
+  combinedStory: "🍀 Officially, our chalet is still listed as “Klaver Vier”, Dutch for the four-leaf clover. We think that is a lovely sign: whoever arrives here has found their very own “Gommer Glück”, the luck of the Goms.",
   info_infoNav: "Guest info",
   kurtaxeTitle: "Tourist tax incl. guest card",
   kurtaxeSub: "Per person and night, holiday apartments",
@@ -205,7 +347,7 @@ Object.assign(translations.en, {
 Object.assign(translations.nl, {
   locationEyebrow: "BELLWALD-RIED",
   locationTitle: "Rustig gelegen.<br>Goed verbonden.",
-  locationBody: "Jullie rustplek in het gehucht Ried, op enkele autominuten van Bellwald en het dalstation. Met het OV: via Fürgangen en de Bellwaldbahn naar Bellwald.",
+  locationBody: "Jullie rustplek in het gehucht Ried, op een korte wandeling van Bellwald en het dalstation. Met het OV: via Fürgangen en de Bellwaldbahn naar Bellwald.",
   locationCaption: "JULLIE BELLHEIM IN RIED",
   mapAlt: "Kaart van Zwitserland met Bellwald in Boven-Wallis",
   accessTitle: "Reis naar Bellwald",
@@ -232,10 +374,10 @@ Object.assign(translations.nl, {
   winterMapLink: "Interactieve pistekaart",
   apartmentsEyebrow: "TWEE KARAKTERS · ÉÉN THUIS",
   apartmentsTitle: "Wiisshoru & Schwarznasa.<br>Apart. Of samen.",
-  apartmentsNote: "Een heel chalet voor een gezamenlijke vakantie of een appartement voor jezelf: kies het verblijf in Bellheim dat bij jullie past.",
+  apartmentsNote: "Een heel chalet voor een gezamenlijke vakantie of een appartement voor jezelf.",
   introEyebrow: "ÉÉN CHALET · TWEE APPARTEMENTEN · JULLIE BELLHEIM",
   introTitle: "Samen zijn.<br>Ruimte voor jezelf.",
-  introBody: "In het mooie gehucht Ried bij Bellwald ligt Bellheim: een chalet dat verbindt en ruimte voor jezelf laat. Geniet van het hele huis met familie en vrienden, kom samen als stel of ontspan alleen. Wiisshoru op de bovenverdieping en Schwarznasa op de begane grond zijn apart of samen te boeken.",
+  introBody: "In het mooie gehucht Ried bij Bellwald ligt ons Bellheim: een chalet dat verbindt en ruimte voor jezelf laat. Geniet van het hele huis met familie en vrienden, kom samen als stel of ontspan alleen. Wiisshoru op de bovenverdieping en Schwarznasa op de begane grond zijn apart of samen te boeken.",
   heroEyebrow: "BELLWALD · WALLIS · ZWITSERLAND",
   heroTitle: "Wolkom in<br>Bellheim!",
   slogan: "Wolkom in Bellheim. Zin in bergtijd?",
@@ -245,18 +387,89 @@ Object.assign(translations.nl, {
   ownSpaceTitle: "Met z'n tweeën. Of alleen.",
   ownSpaceBody: "Een appartement als eigen rustplek. Voor tijd samen, vrije gedachten en bergdagen in je eigen tempo.",
   rootsTitle: "Een stukje Wallis",
-  rootsBody: "Wiisshoru ontmoet Schwarznasa: geïnspireerd op de Weisshorn en het Walliser zwartneusschaap. Authentiek en behaaglijk.",
+  rootsBody: "Wiisshoru ontmoet Schwarznasa: geïnspireerd op de vierduizender Weisshorn (4506 m) en het Walliser zwartneusschaap. Authentiek en behaaglijk.",
   belalpDescription: "Vernoemd naar de Weisshorn: licht, hout en een weids uitzicht. Het appartement op de bovenverdieping met open vide biedt ruimte voor gezamenlijke bergdagen.",
   baileyDescription: "Vernoemd naar het Walliser zwartneusschaap: eigenzinnig en vol charme. Het knusse appartement op de begane grond met tuinterras is een plek om aan te komen en op adem te komen.",
   combinedSubtitle: "Wiisshoru + Schwarznasa · tot 10 gasten",
 
-  footerLine: "Eén chalet. Twee appartementen. Wolkom in Bellheim. Zin in bergtijd?",
+  footerLine: "Eén chalet. Twee appartementen. Bellheim",
   galleryPrevious: "Vorige afbeelding",
   galleryNext: "Volgende afbeelding",
   experienceTitle: "Betoverend Bellwald",
 
-  guestCardBody: "Als overnachtende gast in Bellheim ontvang je de Bellwald Gästekarte. Deze biedt seizoensgebonden zomer- en wintervoordelen: in de zomer gratis gebruik van de bergbanen in Bellwald (bikepark en funsportmateriaal uitgesloten); in de winter onder meer de skibus en kinderopvang. Het aanbod verschilt per seizoen; de gastheer zorgt vóór aankomst voor de kaart.",
+  guestCardBody: "Gasten in Bellheim ontvangen de Bellwald Gästekarte: in de zomer gratis bergbanen (zonder bikepark en funsportmateriaal), in de winter onder meer skibus en kinderopvang. De toeristenbelasting betaal je direct aan de gastheer, graag via TWINT.",
   contactLabel: "BOEKINGSAANVRAGEN",
+  mailTemplateSubject: "Aanvraag Chalet Bellheim",
+  mailTemplateBody: "Beste Chalet Bellheim\n\nWe zouden graag bij jullie verblijven en willen de beschikbaarheid navragen:\n\nAccommodatie: hele chalet / Wiisshoru / Schwarznasa\nAantal gasten: x volwassenen, x kinderen\nPeriode: van DD.MM.JJJJ tot DD.MM.JJJJ (minimaal 2 nachten)\n\nIs de accommodatie in deze periode beschikbaar?\n\nHartelijke groet\n",
+  minStay: "Minimaal verblijf: 2 nachten",
+  priceFrom: "vanaf",
+  priceUnitNight: "/ nacht",
+  perWeekFrom: "per week vanaf",
+  priceDeal: "7 nachten voor de prijs van 6",
+  priceBeds1: "1 tweepersoonsbed · 2 stapelbedden",
+  priceBeds2: "1 tweepersoonsbed · 2 eenpersoonsbedden · vide",
+  priceBeds3: "Beide appartementen samen",
+  faqTimesQ: "Wanneer zijn check-in en check-out?",
+  faqTimesA: "Check-out tot 11:00 uur, check-in vanaf 14:00 uur.",
+  faqParkQ: "Is er parkeergelegenheid?",
+  faqParkA: "Ja, twee plekken: een garagebox onder het chalet (ca. 3 minuten lopen) en een plek in de ondergrondse garage onder het chalet (ca. 7 minuten lopen).",
+  faqDogQ: "Mag mijn hond mee?",
+  faqDogA: "Honden op aanvraag. Omdat er in onze familie allergieën zijn, overleggen we dit graag vooraf met jullie.",
+  factParking: "2 parkeerplaatsen",
+  aboutEyebrow: "OVER ONS",
+  aboutTitle: "Hallo, wij zijn<br>Fabian, Natalie, Leana en Bailey.",
+  aboutBody1: "Met Wallis zijn we al sinds onze jeugd verbonden: wandelen in Bellwald, Saas-Fee en Zermatt, wijnproeverijen met vrienden in Turtmann en Visp of skiën in het grensoverschrijdende Portes du Soleil.",
+  aboutBody2: "Met Chalet Bellheim is een kleine droom uitgekomen: aankomen, pauzeren, genieten. Ambrüf, ambrii! (Walliser Duits voor \"naar boven, naar beneden\") We delen de zonnige kant van Wallis graag met jullie.",
+  aboutQuote: "Het leven is niet zwart of wit. Hooguit het Walliser zwartneusschaap.",
+  aboutQuoteNote: "Die hebben ons trouwens bij de allereerste bezichtiging van het chalet helemaal betoverd.",
+  navFaq: "Vragen",
+  heroButton2: "Beschikbaarheid bekijken",
+  factGuests: "Tot 10 gasten",
+  factApartments: "2 appartementen",
+  factLift: "Kabelbaan te voet",
+  factView: "Uitzicht op de Weisshorn",
+  factStove: "Houtkachel",
+  factWifi: "Wifi",
+  factNights: "Vanaf 2 nachten",
+  regionEyebrow: "UIT DE REGIO",
+  regionTitle: "Typisch Wallis.<br>Onze tips.",
+  regionCholeraTitle: "Gommer Cholera",
+  regionCholeraBody: "De klassieker uit het Goms: een gesloten taart met aardappelen, prei, appels en kaas. Stevig, zoet en hartig tegelijk.",
+  regionRacletteTitle: "Raclette & gedroogd vlees",
+  regionRacletteBody: "Walliser raclettekaas AOP en luchtgedroogd vlees horen bij elke bergavond. Een racletteset staat klaar in het chalet.",
+  regionBreadTitle: "Walliser roggebrood",
+  regionBreadBody: "Donker, stevig roggebrood met AOP-keurmerk. Perfect bij kaas, gedroogd vlees en een glas Walliser wijn.",
+  regionWineEyebrow: "ONZE WIJNTIP",
+  regionWineBody: "De wijnkelder van de familie Baumann in Turtmann: proeverijen en kelderrondleidingen op afspraak, de eigen druivensoort Mennas en een bed & breakfast bij natuurpark Pfyn-Finges.",
+  regionWineLink: "Bezoek diroso.ch",
+  faqEyebrow: "GOED OM TE WETEN",
+  faqTitle: "Veelgestelde vragen",
+  faqMore: "Nog een vraag? Schrijf ons gerust.",
+  faqBedQ: "Wat moet ik meenemen?",
+  faqBedA: "Neem alsjeblieft zelf beddengoed, handdoeken en theedoeken mee. De bedden: Wiisshoru 1 tweepersoonsbed 180 × 200 cm, 2 eenpersoonsbedden 90 × 200 cm en 2 slaapplaatsen op de vide. Schwarznasa 1 tweepersoonsbed 160 × 200 cm en 2 stapelbedden 90 × 200 cm.",
+  faqCleanQ: "Wie doet de eindschoonmaak?",
+  faqCleanA: "De schoonmaak doen jullie zelf. Plan op de vertrekdag wat tijd in: stofzuigen, badkamer en toiletten schoonmaken, oppervlakken afnemen en de koelkast leeghalen. Stofzuiger en schoonmaakmiddelen zijn aanwezig.",
+  faqStayQ: "Is er een minimaal verblijf?",
+  faqStayA: "Ja, minimaal 2 nachten. Beide appartementen zijn apart of samen als heel chalet te boeken.",
+  faqTaxQ: "Hoe werken check-in en toeristenbelasting?",
+  faqTaxA: "Vóór aankomst vullen jullie een korte online pre-check-in in; de link krijgen jullie van ons. Daarna ontvangen jullie de Bellwald gastenkaart per e-mail. De toeristenbelasting (CHF 5.80 vanaf 16 jaar, CHF 2.90 van 6 tot 15 jaar, kinderen onder 6 gratis) betalen jullie direct aan de gastheer, graag via TWINT. <a class=\"faq-link\" href=\"Fotos/Chalet_Bellheim_Gaestemappe.pdf\" target=\"_blank\" rel=\"noopener\">Gastenmap downloaden (PDF) ↗</a>",
+  faqKidsQ: "Is het chalet kindvriendelijk?",
+  faqKidsA: "Zeker. Er is een IKEA-kinderstoel, twee sleetjes voor de sneeuw en in Wiisshoru een vide met speelkamer en speelgoed. In de winter biedt de gastenkaart onder meer kinderopvang.",
+  availabilityEyebrow: "VRIJ OF BEZET?",
+  availabilityTitle: "Beschikbaarheid",
+  availabilityBody: "Gemarkeerd zijn de bezette nachten. Op een vertrekdag is een nieuwe aankomst mogelijk. Voor het hele chalet moeten beide appartementen vrij zijn.",
+  footerGuestbook: "Gastenmap (PDF)",
+  postcardGreeting: "Groeten uit",
+  postcardSub: "Wallis · Zwitserland · 1560 m",
+  navPrices: "Prijzen",
+  pricesTitle: "Prijzen",
+  pricesStatus: "Prijzen voor het hele appartement, exclusief toeristenbelasting.",
+  perNight: "per nacht vanaf",
+  perWeek: "per week",
+  pricesGuests4: "tot 4 gasten",
+  pricesGuests7: "6 gasten",
+  pricesGuests10: "tot 10 gasten",
+  combinedStory: "🍀 Officieel staat ons chalet nog ingeschreven als ‘Klaver Vier’, het klavertje vier dat geluk brengt. Voor ons een mooi teken: wie hier aankomt, heeft zijn eigen ‘Gommer Glück’ gevonden.",
   info_infoNav: "Gastinfo",
   kurtaxeTitle: "Toeristenbelasting incl. gastenkaart",
   kurtaxeSub: "Per persoon per nacht, vakantiewoningen",
@@ -287,58 +500,85 @@ Object.assign(translations.nl, {
 const photoGalleryImages = {
   belalp: [
     "Fotos/wiisshoru-schiefertafel.jpg",
-    "Fotos/Wiishoru/1753685094-Agten-Immoblilien-Chalet-kaufen-Bellwald_(34).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685054-Agten-Immoblilien-Chalet-kaufen-Bellwald_(2).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685097-Agten-Immoblilien-Chalet-kaufen-Bellwald_(36).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/a44c2a7f04c159d54b1dba2d1da7d733.jpg",
-    "Fotos/Wiishoru/1753685096-Agten-Immoblilien-Chalet-kaufen-Bellwald_(35).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685099-Agten-Immoblilien-Chalet-kaufen-Bellwald_(37).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685100-Agten-Immoblilien-Chalet-kaufen-Bellwald_(38).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685105-Agten-Immoblilien-Chalet-kaufen-Bellwald_(40).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685108-Agten-Immoblilien-Chalet-kaufen-Bellwald_(42).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685103-Agten-Immoblilien-Chalet-kaufen-Bellwald_(39).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685109-Agten-Immoblilien-Chalet-kaufen-Bellwald_(43).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685111-Agten-Immoblilien-Chalet-kaufen-Bellwald_(44).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685112-Agten-Immoblilien-Chalet-kaufen-Bellwald_(45).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685052-Agten-Immoblilien-Chalet-kaufen-Bellwald_(1).jpg-1799x2400.webp",
-    "Fotos/Wiishoru/20260911_091426.jpg",
-    "Fotos/Wiishoru/1753685093-Agten-Immoblilien-Chalet-kaufen-Bellwald_(33).jpg-3000x2250.webp",
-    "Fotos/Wiishoru/1753685058-Agten-Immoblilien-Chalet-kaufen-Bellwald_(7).jpg-3000x1686.webp"
+    "Fotos/web/Wiishoru/file_000000005dd89210b880311f1f7874fe.jpg",
+    "Fotos/web/Wiishoru/file_000000007cd09210a595163e34cad2e2.jpg",
+    "Fotos/web/Wiishoru/file_00000000fa749210a78fe9c033db9c23.jpg",
+    "Fotos/web/Wiishoru/file_0000000021d49210b8adb50f174ecc0d.jpg",
+    "Fotos/web/Wiishoru/file_00000000ed949210beebdf4d77d05378.jpg",
+    "Fotos/web/Wiishoru/file_00000000916c9210a7ba0fc37ab99664.jpg",
+    "Fotos/web/Wiishoru/file_000000001a289210bbc0edddbacd52b7.jpg",
+    "Fotos/web/Wiishoru/file_0000000035909210be19d19cb06bf856.jpg",
+    "Fotos/web/Wiishoru/file_00000000196892109dde0447ac0090a1.jpg",
+    "Fotos/web/Wiishoru/file_00000000d50c92108da324ad589eee74.jpg",
+    "Fotos/web/Wiishoru/file_000000000d049210b58f861f3773ef32.jpg",
+    "Fotos/web/Wiishoru/file_00000000fc5c9210b0e095a758708324.jpg",
+    "Fotos/web/Wiishoru/file_000000001b50921080466e437aa13e51.jpg",
+    "Fotos/web/Wiishoru/file_000000001c209210a61d79b147407a56.jpg",
+    "Fotos/web/Wiishoru/file_00000000f83492109632cda7aa8ae02f.jpg",
+    "Fotos/web/Wiishoru/file_00000000bf4c9210bae16955601c79d8.jpg"
   ],
   bailey: [
     "Fotos/schwarznasa-schiefertafel.jpg",
-    "Fotos/Schwarznasa/1753685077-Agten-Immoblilien-Chalet-kaufen-Bellwald_(22).jpg-3000x2249.webp",
-    "Fotos/Schwarznasa/1753685080-Agten-Immoblilien-Chalet-kaufen-Bellwald_(24).jpg-3000x2250.webp",
-    "Fotos/Schwarznasa/1753685081-Agten-Immoblilien-Chalet-kaufen-Bellwald_(25).jpg-3000x2250.webp",
-    "Fotos/Schwarznasa/1753685078-Agten-Immoblilien-Chalet-kaufen-Bellwald_(23).jpg-3000x2250.webp",
-    "Fotos/Schwarznasa/1753685084-Agten-Immoblilien-Chalet-kaufen-Bellwald_(27).jpg-3000x2250.webp",
-    "Fotos/Schwarznasa/a212fa4ec58d03b420f335c0500cac00.jpg",
-    "Fotos/Schwarznasa/1753685086-Agten-Immoblilien-Chalet-kaufen-Bellwald_(28).jpg-3000x2250.webp"
+    "Fotos/web/Schwarznasa/file_0000000007409210a7d33c39333721f3.jpg",
+    "Fotos/web/Schwarznasa/file_000000004e849210990b2016aa0bbc71.jpg",
+    "Fotos/web/Schwarznasa/file_000000001f949210a7b9c6d1d6b806b8.jpg",
+    "Fotos/web/Schwarznasa/file_0000000006bc9210ad228538caa029da.jpg",
+    "Fotos/web/Schwarznasa/file_00000000992092109483e43f0447631a.jpg",
+    "Fotos/web/Schwarznasa/file_00000000f8789210a0e816ffe8c14a1f.jpg",
+    "Fotos/web/Schwarznasa/file_000000001610921094b1e1c0a2e48040.jpg",
+    "Fotos/web/Schwarznasa/file_00000000907c92108716d15d0271abcd.jpg",
+    "Fotos/web/Schwarznasa/file_00000000f9fc92108b12f84923e3b656.jpg",
+    "Fotos/web/Schwarznasa/file_0000000044489210aa120de7653e15ff.jpg"
   ],
   bellevue: [
-    "Fotos/Gemini_Generated_Image_dnlngtdnlngtdnln.jpg",
-    "Fotos/Bellheim/20261229_151039.jpg",
-    "Fotos/Bellheim/20261226_131136.jpg",
-    "Fotos/Bellheim/1753685067-Agten-Immoblilien-Chalet-kaufen-Bellwald_(14).jpg-3000x1848.webp",
-    "Fotos/Bellheim/1753685070-Agten-Immoblilien-Chalet-kaufen-Bellwald_(16).jpg-3000x1763.webp",
-    "Fotos/Bellheim/20261226_082443.jpg",
-    "Fotos/Bellheim/1753685056-Agten-Immoblilien-Chalet-kaufen-Bellwald_(5).jpg-3000x1686.webp",
-    "Fotos/Bellheim/1767630534-Agten-Immobilien-Chalet-kaufen-Bellwald-Goms-KI.png-1536x1024.webp"
+    "Fotos/web/Bellheim/file_00000000f4f09210b2588f58e375d319.jpg",
+    "Fotos/web/Bellheim/20261226_131136.jpg",
+    "Fotos/web/Bellheim/1753685070-Agten-Immoblilien-Chalet-kaufen-Bellwald_(16).jpg-3000x1763.jpg",
+    "Fotos/web/Bellheim/90fcaf7f060d2c3366dbe0bddf9438d8.jpg",
+    "Fotos/web/Bellheim/file_00000000cb4c92109dea0b9144d1e869.jpg",
+    "Fotos/web/Bellheim/1753685056-Agten-Immoblilien-Chalet-kaufen-Bellwald_(5).jpg-3000x1686.jpg",
+    "Fotos/web/Bellheim/1767630534-Agten-Immobilien-Chalet-kaufen-Bellwald-Goms-KI.png-1536x1024.jpg",
+    "Fotos/web/Bellheim/20261226_082443.jpg",
+    "Fotos/web/Bellheim/file_00000000e0289210af9a204fa24d86e2.jpg",
+    "Fotos/web/Bellheim/20261225_225603.jpg",
+    "Fotos/web/Bellheim/file_00000000e5d49210a51d83917752625d.jpg",
+    "Fotos/web/Bellheim/file_00000000e4349210bb3657ccd28178c2.jpg"
   ],
   bellwaldSummer: [
     "Fotos/bellwald-sommer.svg",
-    "Fotos/Bellwald/1753685074-Agten-Immoblilien-Chalet-kaufen-Bellwald_(20).jpg-3000x1415.webp",
-    "Fotos/Bellwald/1753685075-Agten-Immoblilien-Chalet-kaufen-Bellwald_(21).jpg-3000x1687.webp",
-    "Fotos/Bellwald/20260911_080137.jpg"
+    "Fotos/web/Bellwald/1753685074-Agten-Immoblilien-Chalet-kaufen-Bellwald_(20).jpg-3000x1415.jpg",
+    "Fotos/web/Bellwald/1753685075-Agten-Immoblilien-Chalet-kaufen-Bellwald_(21).jpg-3000x1687.jpg",
+    "Fotos/web/Bellwald/20260911_080137.jpg"
   ],
   bellwaldWinter: [
     "Fotos/bellwald-winter.svg",
-    "Fotos/Bellwald/20261226_144851.jpg",
-    "Fotos/Bellwald/20261227_120258.jpg",
-    "Fotos/Bellheim/20261211_130025.jpg",
-    "Fotos/Bellheim/1767630534-Agten-Immobilien-Chalet-kaufen-Bellwald-Goms-KI.png-1536x1024.webp"
+    "Fotos/web/Bellwald/file_0000000004a89210813f79fa302aafd1.jpg",
+    "Fotos/web/Bellwald/file_000000004e6c9210be66efc6c4604d7f.jpg",
+    "Fotos/web/Bellwald/file_00000000554c9210ad9978341f898de8.jpg",
+    "Fotos/web/Bellwald/file_000000006a309210b44d9bc9a1eb9eae.jpg",
+    "Fotos/web/Bellwald/file_0000000082789210ad0ad183f984957f.jpg",
+    "Fotos/web/Bellwald/file_00000000dd3892108329fdeba1ce2eb0.jpg",
+    "Fotos/web/Bellwald/file_00000000fbec92108fdfbbe1f5e65efb.jpg"
   ]
 };
+
+// Verfügbarkeit: öffentliche Google-Kalender (nur frei/belegt sichtbar).
+// Buchungen fürs ganze Chalet im Kalender «Chalet Bellheim» eintragen; dieser erscheint in beiden Wohnungen.
+const wholeChaletCalendar = "ecbaf284ac7838f8fa9180125617e007c4874035b2acdd87a5595e9e5ac8c2cb@group.calendar.google.com";
+const availabilityCalendars = {
+  Wiisshoru: "6153556a480845c39f91b1f0a256a762310ac0dbe2f662cf4c097d61715cf916@group.calendar.google.com",
+  Schwarznasa: "ed22701b5f2f9dc369e341001f6a5378ce50e3a52f27caf952c15e94e7de7d43@group.calendar.google.com"
+};
+function renderAvailability(language) {
+  const section = document.querySelector("#verfuegbarkeit");
+  const entries = Object.entries(availabilityCalendars).filter(([, id]) => id);
+  if (!section || !entries.length) return;
+  section.hidden = false;
+  section.querySelector(".availability-grid").innerHTML = entries.map(([name, id]) => {
+    const sources = [id, wholeChaletCalendar].filter(Boolean).map((source) => `src=${encodeURIComponent(source)}&color=%23a45d3d`).join("&");
+    return `<figure class="availability-card"><figcaption>${name}</figcaption><iframe title="${name}" loading="lazy" src="https://calendar.google.com/calendar/embed?${sources}&ctz=Europe%2FZurich&hl=${language}&mode=MONTH&wkst=2&showTitle=0&showPrint=0&showTabs=0&showCalendars=0&showTz=0"></iframe></figure>`;
+  }).join("");
+}
 
 const languageSelect = document.querySelector("#language-select");
 
@@ -354,6 +594,13 @@ function setLanguage(language) {
     const translated = translations[selected][element.dataset.i18nAria];
     if (translated) element.setAttribute("aria-label", translated);
   });
+  const mailSubject = translations[selected].mailTemplateSubject;
+  const mailBody = translations[selected].mailTemplateBody;
+  if (mailSubject && mailBody) {
+    const mailHref = `mailto:chalet.bellheim@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody.replace(/\n/g, "\r\n"))}`;
+    document.querySelectorAll("[data-mail-template]").forEach((element) => { element.href = mailHref; });
+  }
+  renderAvailability(selected);
   localStorage.setItem("bellevue-language", selected);
 }
 
@@ -364,6 +611,27 @@ else if (savedLanguage && translations[savedLanguage]) languageSelect.value = sa
 setLanguage(languageSelect.value);
 languageSelect.addEventListener("change", () => setLanguage(languageSelect.value));
 document.querySelector("#year").textContent = new Date().getFullYear();
+
+// Anfrage-Button am Handy: nur zeigen, wenn weder Hero, Anfrage noch Footer sichtbar sind
+const mobileCta = document.querySelector(".mobile-cta");
+if (mobileCta && "IntersectionObserver" in window) {
+  const inView = new Set();
+  const ctaObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => (entry.isIntersecting ? inView.add(entry.target) : inView.delete(entry.target)));
+    mobileCta.classList.toggle("is-visible", inView.size === 0);
+  });
+  ["#start", "#anfrage", ".site-footer"].forEach((selector) => { const element = document.querySelector(selector); if (element) ctaObserver.observe(element); });
+}
+
+// Kopierschutz: Rechtsklick, Ziehen, Kopieren und Speichern-Tastenkürzel unterbinden
+const isEditable = (target) => target instanceof Element && target.closest("input, select, textarea, .booking-contact-mail");
+document.addEventListener("contextmenu", (event) => { if (!isEditable(event.target)) event.preventDefault(); });
+document.addEventListener("dragstart", (event) => { if (event.target instanceof HTMLImageElement || event.target instanceof SVGElement) event.preventDefault(); });
+["copy", "cut"].forEach((type) => document.addEventListener(type, (event) => { if (!isEditable(event.target)) event.preventDefault(); }));
+document.addEventListener("keydown", (event) => {
+  const key = event.key.toLowerCase();
+  if ((event.ctrlKey || event.metaKey) && ["s", "u", "p"].includes(key)) event.preventDefault();
+});
 
 const month = Number(new Intl.DateTimeFormat("en", { month: "numeric", timeZone: "Europe/Zurich" }).format(new Date()));
 const season = month <= 3 || month === 12 ? "winter" : month <= 7 ? "spring-summer" : "autumn";
@@ -399,6 +667,9 @@ document.querySelectorAll(".photo-gallery[data-gallery]").forEach((gallery) => {
       failedInRow = 0;
       const isCover = requestedIndex === 0 && Boolean(gallery.dataset.coverAlt);
       image.classList.toggle("gallery-cover", isCover);
+      const isPortrait = nextImage.naturalHeight > nextImage.naturalWidth;
+      const isFramed = !isCover && isPortrait && !/\.svg$/i.test(images[requestedIndex]);
+      image.classList.toggle("gallery-framed", isFramed);
       image.src = nextImage.src;
       image.alt = isCover ? gallery.dataset.coverAlt : gallery.dataset.alt || "";
       counter.textContent = `${requestedIndex + 1} / ${images.length}`;
