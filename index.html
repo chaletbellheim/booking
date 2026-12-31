@@ -29,8 +29,8 @@
       document.documentElement.dataset.season = m <= 3 || m === 12 ? "winter" : m <= 7 ? "spring-summer" : "autumn";
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=anchor-20261231">
-  <script src="app.js?v=anchor-20261231" defer></script>
+  <link rel="stylesheet" href="styles.css?v=tax-20261231">
+  <script src="app.js?v=tax-20261231" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -208,7 +208,7 @@
     <section class="location section-wrap" id="lage">
       <div class="location-copy"><h2 data-i18n="accessTitle">Anreise nach Bellwald</h2><p data-i18n="locationBody">Ein Rückzugsort im Weiler Ried. Bellwald und die Talstation sind ein kurzer Spaziergang entfernt. Mit dem ÖV: via Fürgangen und Bellwaldbahn nach Bellwald.</p><a class="text-link" href="https://www.sbb.ch/de" target="_blank" rel="noreferrer"><span data-i18n="timetableLink">Verbindungen bei der SBB planen</span><span aria-hidden="true">↗</span></a></div>
       <div class="access">
-        <figure class="access-map"><img src="Fotos/map.jpeg?v=anchor-20261231" alt="Karte der Schweiz mit Bellwald im Oberwallis und den Anfahrtswegen über die Autoverlade Lötschberg und Furka" loading="lazy"></figure>
+        <figure class="access-map"><img src="Fotos/map.jpeg?v=tax-20261231" alt="Karte der Schweiz mit Bellwald im Oberwallis und den Anfahrtswegen über die Autoverlade Lötschberg und Furka" loading="lazy"></figure>
         <div class="access-info">
           <div class="access-grid">
             <div><h4 data-i18n="accessTrainTitle">Mit der Bahn</h4><p data-i18n="accessTrainBody">Per Bahn bis Fürgangen-Bellwald (via Visp oder Andermatt), dann mit der Bellwaldbahn hinauf nach Bellwald.</p>
@@ -224,14 +224,14 @@
       </div>
     </section>
 
-    <section class="guest-card-band">
+    <section class="guest-card-band" id="gaestekarte">
       <img class="guest-card-mark" src="Fotos/gaestekarte-bellwald.png" alt="Offizielle Bellwald Gästekarte" loading="lazy">
       <div><h2 data-i18n="guestCardTitle">Kleine Karte.<br>Mehr Möglichkeiten.</h2></div>
       <div class="guest-card-copy"><p data-i18n="guestCardBody">Als Gäste im Bellheim erhaltet ihr die Bellwald Gästekarte: im Sommer gratis Bergbahnen (ohne Bikepark und Funsportgeräte), im Winter unter anderem Skibus und Kinderbetreuung. Die Kurtaxe bezahlt ihr direkt beim Gastgeber, gerne per TWINT.</p><div class="kurtaxe"><h3 data-i18n="kurtaxeTitle">Kurtaxe inkl. Gästekarte</h3><p class="kurtaxe-sub" data-i18n="kurtaxeSub">Pro Person und Nacht</p><ul><li><span data-i18n="kurtaxeAdults">Erwachsene</span><b>CHF 5.80</b></li><li><span data-i18n="kurtaxeYouth">Jugendliche 6–15 Jahre</span><b>CHF 2.90</b></li><li><span data-i18n="kurtaxeChildren">Kinder unter 6 Jahre</span><b data-i18n="kurtaxeFree">gratis</b></li></ul></div><a href="https://www.bellwald.ch/planen-buchen/service-vorteile/gaestekarte-kurtaxe#c12560" target="_blank" rel="noreferrer" class="text-link text-link-light"><span data-i18n="guestCardLink">Aktuelle Gästekarten-Vorteile ansehen</span><span aria-hidden="true">↗</span></a></div>
     </section>
 
     <section class="prices section-wrap" id="preise">
-      <div class="prices-intro"><h2 data-i18n="pricesTitle">Preise</h2><p class="prices-status" data-i18n="pricesStatus">Preise für die ganze Wohnung, zuzüglich Kurtaxe.</p><p class="min-stay" data-i18n="minStay">Mindestaufenthalt: 2 Nächte</p></div>
+      <div class="prices-intro"><h2 data-i18n="pricesTitle">Preise</h2><p class="prices-status" data-i18n="pricesStatus">Preise für die ganze Wohnung, <a href="#preis-kurtaxe">zuzüglich Kurtaxe</a>.</p><p class="min-stay" data-i18n="minStay">Mindestaufenthalt: 2 Nächte</p></div>
       <div class="price-grid">
         <article class="price-card">
           
@@ -260,6 +260,15 @@
           <p class="price-deal" data-i18n="priceDeal">7 Nächte zum Preis von 6</p>
           <a class="price-cta" href="#verfuegbarkeit"><span data-i18n="heroButton2">Verfügbarkeit prüfen</span><span aria-hidden="true">→</span></a>
         </article>
+      </div>
+      <div class="price-tax" id="preis-kurtaxe">
+        <div class="price-tax-head"><h3 data-i18n="kurtaxeTitle">Kurtaxe inkl. Gästekarte</h3><p data-i18n="priceTaxSub">Zusätzlich pro Person und Nacht, bezahlt direkt beim Gastgeber, gerne per TWINT.</p></div>
+        <ul class="price-tax-rates">
+          <li><span data-i18n="kurtaxeAdults">Erwachsene</span><b>CHF 5.80</b></li>
+          <li><span data-i18n="kurtaxeYouth">Jugendliche 6–15 Jahre</span><b>CHF 2.90</b></li>
+          <li><span data-i18n="kurtaxeChildren">Kinder unter 6 Jahre</span><b data-i18n="kurtaxeFree">gratis</b></li>
+        </ul>
+        <a class="text-link" href="#gaestekarte"><span data-i18n="priceTaxLink">Was die Gästekarte bietet</span><span aria-hidden="true">↑</span></a>
       </div>
     </section>
 

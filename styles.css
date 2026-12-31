@@ -679,3 +679,14 @@ section[id] { scroll-margin-top: calc(var(--header-h, 90px) - 1px); }
   .main-nav a:not(.nav-cta), .main-nav .nav-cta { flex: 1 1 auto; justify-content: center; min-height: 30px; padding: 5px 4px; font-size: clamp(10px, 2.95vw, 12px); }
   html:lang(nl) .main-nav a:not(.nav-cta), html:lang(nl) .main-nav .nav-cta { font-size: clamp(9px, 2.6vw, 11.5px); padding-inline: 3px; }
 }
+
+/* Preise: Kurtaxe-Hinweis */
+.prices-status a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.price-tax { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) auto; align-items: center; gap: 14px 32px; margin-top: 22px; padding: 20px 24px; border: 1px dashed var(--pine); border-radius: 10px; background: var(--paper-deep); }
+.price-tax-head h3 { margin: 0 0 4px; color: var(--pine); font-size: 20px; }
+.price-tax-head p { margin: 0; color: var(--muted); font-size: 12px; }
+.price-tax-rates { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 13px; }
+.price-tax-rates li { display: flex; justify-content: space-between; gap: 16px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.price-tax-rates li:last-child { padding-bottom: 0; border-bottom: 0; }
+.price-tax-rates b { color: var(--pine); white-space: nowrap; }
+@media (max-width: 860px) { .price-tax { grid-template-columns: 1fr; } }
