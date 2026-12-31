@@ -546,6 +546,9 @@ const photoGalleryImages = {
   ],
   bellwaldSummer: [
     "Fotos/bellwald-sommer.svg",
+    "Fotos/web/Bellwald/sommer-bike-trail.jpg",
+    "Fotos/web/Bellwald/sommer-aletschgletscher.jpg",
+    "Fotos/web/Bellwald/sommer-haengebruecke-goms.jpg",
     "Fotos/web/Bellwald/1753685074-Agten-Immoblilien-Chalet-kaufen-Bellwald_(20).jpg-3000x1415.jpg",
     "Fotos/web/Bellwald/1753685075-Agten-Immoblilien-Chalet-kaufen-Bellwald_(21).jpg-3000x1687.jpg",
     "Fotos/web/Bellwald/20260911_080137.jpg"
@@ -615,9 +618,12 @@ document.querySelector("#year").textContent = new Date().getFullYear();
 // Kopfhöhe für Sprungziele merken und aktiven Abschnitt im Menü markieren
 const siteHeader = document.querySelector(".site-header");
 const mainNav = document.querySelector(".main-nav");
-const setHeaderHeight = () => document.documentElement.style.setProperty("--header-h", `${siteHeader.offsetHeight}px`);
+const setHeaderHeight = () => document.documentElement.style.setProperty("--header-h", `${siteHeader.getBoundingClientRect().height}px`);
 setHeaderHeight();
 window.addEventListener("resize", setHeaderHeight);
+window.addEventListener("load", setHeaderHeight);
+if (document.fonts) document.fonts.ready.then(setHeaderHeight);
+if ("ResizeObserver" in window) new ResizeObserver(setHeaderHeight).observe(siteHeader);
 if (mainNav && "IntersectionObserver" in window) {
   const navLinks = [...mainNav.querySelectorAll('a[href^="#"]')];
   const navAlias = { region: "erleben", verfuegbarkeit: "anfrage" };

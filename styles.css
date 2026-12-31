@@ -654,7 +654,7 @@ input, select, textarea, .booking-contact-mail { -webkit-user-select: text; user
 .faq-item .faq-link { display: inline-block; margin-top: 8px; color: var(--pine); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 
 /* Navigation: aktiver Abschnitt + kompakter Kopf am Handy */
-section[id] { scroll-margin-top: calc(var(--header-h, 90px) + 8px); }
+section[id] { scroll-margin-top: calc(var(--header-h, 90px) - 1px); }
 .main-nav a.is-active:not(.nav-cta) { color: var(--pine); font-weight: 700; text-decoration: underline; text-decoration-color: var(--clay); text-decoration-thickness: 2px; text-underline-offset: 7px; }
 @media (max-width: 760px) {
   .site-header { gap: 6px 8px; padding: 8px 4%; }
