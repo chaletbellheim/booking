@@ -29,8 +29,8 @@
       document.documentElement.dataset.season = m <= 3 || m === 12 ? "winter" : m <= 7 ? "spring-summer" : "autumn";
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=wiishoru2-20261231">
-  <script src="app.js?v=wiishoru2-20261231" defer></script>
+  <link rel="stylesheet" href="styles.css?v=zugang2-20261231">
+  <script src="app.js?v=zugang2-20261231" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -208,7 +208,7 @@
     <section class="location section-wrap" id="lage">
       <div class="location-copy"><h2 data-i18n="accessTitle">Anreise nach Bellwald</h2><p data-i18n="locationBody">Ein Rückzugsort im Weiler Ried. Bellwald und die Talstation sind ein kurzer Spaziergang entfernt. Mit dem ÖV: via Fürgangen und Bellwaldbahn nach Bellwald.</p><a class="text-link" href="https://www.sbb.ch/de" target="_blank" rel="noreferrer"><span data-i18n="timetableLink">Verbindungen bei der SBB planen</span><span aria-hidden="true">↗</span></a></div>
       <div class="access">
-        <figure class="access-map"><img src="Fotos/map.jpeg?v=wiishoru2-20261231" alt="Karte der Schweiz mit Bellwald im Oberwallis und den Anfahrtswegen über die Autoverlade Lötschberg und Furka" loading="lazy"></figure>
+        <figure class="access-map"><img src="Fotos/map.jpeg?v=zugang2-20261231" alt="Karte der Schweiz mit Bellwald im Oberwallis und den Anfahrtswegen über die Autoverlade Lötschberg und Furka" loading="lazy"></figure>
         <div class="access-info">
           <div class="access-grid">
             <div><h4 data-i18n="accessTrainTitle">Mit der Bahn</h4><p data-i18n="accessTrainBody">Per Bahn bis Fürgangen-Bellwald (via Visp oder Andermatt), dann mit der Bellwaldbahn hinauf nach Bellwald.</p>
@@ -221,6 +221,33 @@
             <p><strong data-i18n="verladLoetsch">Lötschberg (Kandersteg–Goppenstein)</strong><span data-i18n="verladLoetschBody">: ganzjährig, rund 15 Minuten, ideal ab Bern und Basel.</span> <a href="https://www.bls.ch/" target="_blank" rel="noreferrer">BLS ↗</a></p></div>
           <p class="access-note" data-i18n="accessNote">Alle Zeiten sind ungefähre Richtwerte und hängen von Fahrplan und Verkehr ab.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="arrival section-wrap" id="zugang">
+      <div class="arrival-copy"><h2 data-i18n="arrTitle">Zugang &amp; Parkieren</h2><p data-i18n="arrIntro">Vom Parkplatz geht es zu Fuss zum Chalet: der Riederstrasse entlang, durch die Gasse hinauf, beim Brunnen vorbei und über die Wiese.</p></div>
+      <figure class="arrival-map"><a href="Fotos/web/Zugang/zugang-karte.jpg" target="_blank" rel="noopener"><img src="Fotos/web/Zugang/zugang-karte.jpg" alt="Luftbild von Ried mit dem Fussweg von Garagenbox, Tiefgarage und Wendeplatz zum Chalet Bellheim" loading="lazy"></a></figure>
+      <div class="arrival-info">
+        <ol class="arrival-legend">
+          <li><span class="arrival-pin">1</span><div><h4 data-i18n="arrGarageTitle">Garagenbox</h4><p data-i18n="arrGarageBody">Riederstrasse 48, das 4. Tor von links. Von hier ca. 3 Minuten zu Fuss zum Chalet.</p><a class="faq-link" href="https://www.google.com/maps/search/?api=1&amp;query=46.430390%2C8.156280" target="_blank" rel="noopener"><span data-i18n="arrMaps">Auf Google Maps ansehen</span> ↗</a></div></li>
+          <li><span class="arrival-pin">2</span><div><h4 data-i18n="arrTgTitle">Tiefgarage</h4><p data-i18n="arrTgBody">Bellwalderstrasse 381, der Platz direkt neben der Wand. Von hier ca. 7 Minuten zu Fuss zum Chalet.</p><a class="faq-link" href="https://www.google.com/maps/search/?api=1&amp;query=46.428990%2C8.156967" target="_blank" rel="noopener"><span data-i18n="arrMaps">Auf Google Maps ansehen</span> ↗</a></div></li>
+          <li><span class="arrival-pin is-blue">W</span><div><h4 data-i18n="arrWendeTitle">Wendeplatz: Ein- und Ausladen</h4><p data-i18n="arrWendeBody">Zum Ein- und Ausladen kann kurz beim Wendeplatz oben parkiert werden. Achtung Skibus: Bis 9:30 Uhr fährt er noch bis dorthin.</p></div></li>
+          <li><span class="arrival-pin is-gray">3</span><div><h4 data-i18n="arrPublicTitle">Öffentliche Parkfelder</h4><p data-i18n="arrPublicBody">15 Parkfelder an der Riederstrasse bei den Postfächern, je nach Verfügbarkeit.</p></div></li>
+        </ol>
+        <ul class="arrival-lines">
+          <li><i class="ln"></i><span data-i18n="arrLineGarage">Fussweg ab Garagenbox</span></li>
+          <li><i class="ln ln-dash"></i><span data-i18n="arrLineWeg">Wegrecht über die Wiese</span></li>
+          <li><i class="ln ln-blue"></i><span data-i18n="arrLineWende">ab Wendeplatz</span></li>
+          <li><i class="ln ln-gray"></i><span data-i18n="arrLineTg">ab Tiefgarage</span></li>
+        </ul>
+        <div class="arrival-winter"><h4 data-i18n="arrWinterTitle">Im Winter</h4><p data-i18n="arrWinterBody">Es gibt nur einen reduzierten Winterdienst. Das letzte Stück Weg vom Brunnen zum Chalet (ca. 10 m) muss bei Schneefall selber geräumt werden. Die Schneeschaufel steht in der Garagenbox bzw. beim Abstellraum aussen.</p></div>
+      </div>
+      <div class="arrival-photos">
+        <figure style="--r: 1.78"><a href="Fotos/web/Zugang/garagenbox.jpg" target="_blank" rel="noopener"><img src="Fotos/web/Zugang/garagenbox.jpg" alt="Garagenreihe an der Riederstrasse, die Garagenbox des Chalets ist markiert" loading="lazy"></a><figcaption data-i18n="arrCapGarage">1 · Garagenbox, 4. Tor von links</figcaption></figure>
+        <figure style="--r: 1.78"><a href="Fotos/web/Zugang/tiefgarage.jpg" target="_blank" rel="noopener"><img src="Fotos/web/Zugang/tiefgarage.jpg" alt="Tiefgarage mit dem markierten Parkplatz neben der Wand" loading="lazy"></a><figcaption data-i18n="arrCapTg">2 · Tiefgarage, Platz neben der Wand</figcaption></figure>
+        <figure style="--r: 1.37"><a href="Fotos/web/Zugang/weg-sommer.jpg" target="_blank" rel="noopener"><img src="Fotos/web/Zugang/weg-sommer.jpg" alt="Grasweg zwischen Steinmauer und altem Stadel, im Hintergrund das Chalet" loading="lazy"></a><figcaption data-i18n="arrCapSommer">Die Gasse im Sommer</figcaption></figure>
+        <figure style="--r: .56"><a href="Fotos/web/Zugang/weg-winter.jpg" target="_blank" rel="noopener"><img src="Fotos/web/Zugang/weg-winter.jpg" alt="Verschneiter Fussweg über die Wiese zum Chalet" loading="lazy"></a><figcaption data-i18n="arrCapWinter">Über die Wiese im Winter</figcaption></figure>
+        <figure style="--r: .56"><a href="Fotos/web/Zugang/weg-chalet.jpg" target="_blank" rel="noopener"><img src="Fotos/web/Zugang/weg-chalet.jpg" alt="Die letzten Meter zum Chalet Bellheim im Winter" loading="lazy"></a><figcaption data-i18n="arrCapChalet">Die letzten Meter</figcaption></figure>
       </div>
     </section>
 
