@@ -188,6 +188,10 @@ Object.assign(translations.de, {
   faqTaxA: "Vor der Anreise füllt ihr einen kurzen Online-Pre-Check-in aus, den Link erhaltet ihr von uns. Danach kommt die Bellwald Gästekarte per E-Mail. Die Kurtaxe (CHF 5.80 ab 16 Jahren, CHF 2.90 von 6 bis 15 Jahren, Kinder unter 6 gratis) bezahlt ihr direkt beim Gastgeber, gerne per TWINT. <a class=\"faq-link\" href=\"Fotos/Chalet_Bellheim_Gaestemappe.pdf\" target=\"_blank\" rel=\"noopener\">Gästemappe herunterladen (PDF) ↗</a>",
   faqKidsQ: "Ist das Chalet kinderfreundlich?",
   faqKidsA: "Sehr. Es gibt einen IKEA-Hochstuhl, zwei Bobs für den Schnee und in der Wiishoru eine Galerie mit Spielzimmer und Spielsachen. Im Winter bietet die Gästekarte unter anderem Kinderbetreuung.",
+  faqPayQ: "Wie funktionieren Bezahlung und Stornierung?",
+  faqPayA: "Nach der Buchungsbestätigung bezahlt ihr 30 % an, der Rest ist 30 Tage vor der Anreise fällig, per QR-Rechnung oder TWINT. Eine Kaution gibt es nicht. Stornierung bis 60 Tage vor Anreise kostenlos (Bearbeitungsgebühr CHF 50), danach 50 % und ab 30 Tagen vor Anreise 100 %. <a class=\"faq-link\" href=\"#mietbedingungen\">Mietbedingungen ansehen ↓</a>",
+  termsTitle: "Mietbedingungen",
+  termsBody: "<ol class=\"terms-list\"><li><strong>Buchung:</strong> Die Buchung ist verbindlich, sobald wir sie per E-Mail bestätigt haben.</li><li><strong>Zahlung:</strong> 30 % Anzahlung innert 10 Tagen nach der Buchungsbestätigung, der Restbetrag bis 30 Tage vor der Anreise. Bei Buchungen weniger als 30 Tage vor der Anreise ist der ganze Betrag sofort fällig. Bezahlt wird per QR-Rechnung oder TWINT. Eine Kaution gibt es nicht.</li><li><strong>Kurtaxe:</strong> Sie kommt separat dazu und wird direkt beim Gastgeber bezahlt, gerne per TWINT.</li><li><strong>Stornierung durch Gäste:</strong> Bis 60 Tage vor der Anreise kostenlos (Bearbeitungsgebühr CHF 50), 59 bis 30 Tage vor der Anreise 50 % des Mietpreises, weniger als 30 Tage vor der Anreise oder bei Nichterscheinen 100 %. Können wir die Daten weitervermieten, erstatten wir die bezahlten Beträge abzüglich CHF 50. Massgebend ist der Eingang der Stornierung per E-Mail.</li><li><strong>Annullationsversicherung:</strong> Wir empfehlen eine Annullationskostenversicherung, zum Beispiel für Krankheit oder Unfall. Schlechtes Wetter, Schneemangel oder geschlossene Bergbahnen berechtigen nicht zu einer kostenlosen Stornierung.</li><li><strong>Absage durch uns:</strong> Müssen wir aus wichtigem Grund absagen, zum Beispiel wegen eines Schadens am Haus, erstatten wir alle Zahlungen vollständig. Weitere Ansprüche sind ausgeschlossen.</li><li><strong>Aufenthalt:</strong> Check-in ab 14:00 Uhr, Check-out bis 11:00 Uhr. Die Wohnung darf höchstens von der gebuchten Anzahl Personen bewohnt werden. Hunde nur nach Absprache.</li><li><strong>Sorgfalt und Reinigung:</strong> Die Endreinigung machen die Gäste selbst, Bettwäsche und Tücher bitte mitbringen. Schäden bitte sofort melden. Für selbst verursachte Schäden haften die Gäste.</li><li><strong>Winter:</strong> Es gibt nur einen reduzierten Winterdienst. Das letzte Stück Weg zum Chalet räumen die Gäste bei Schneefall selbst.</li></ol>",
   availabilityEyebrow: "FREI ODER BELEGT?",
   availabilityTitle: "Verfügbarkeit",
   availabilityBody: "Markiert sind die belegten Nächte. An einem Abreisetag ist eine neue Anreise möglich. Für das ganze Chalet müssen beide Wohnungen frei sein.",
@@ -376,6 +380,10 @@ Object.assign(translations.en, {
   faqTaxA: "Before arrival you fill in a short online pre-check-in; we will send you the link. You then receive the Bellwald guest card by email. The tourist tax (CHF 5.80 from age 16, CHF 2.90 for ages 6 to 15, children under 6 free) is paid directly to the host, preferably via TWINT. <a class=\"faq-link\" href=\"Fotos/Chalet_Bellheim_Gaestemappe.pdf\" target=\"_blank\" rel=\"noopener\">Download the guest folder (PDF) ↗</a>",
   faqKidsQ: "Is the chalet child-friendly?",
   faqKidsA: "Very. There is an IKEA high chair, two snow sledges and, in Wiishoru, a gallery with a playroom and toys. In winter the guest card also includes childcare, among other things.",
+  faqPayQ: "How do payment and cancellation work?",
+  faqPayA: "After the booking confirmation you pay a 30 % deposit; the balance is due 30 days before arrival, by QR bill or TWINT. There is no security deposit. Cancellation is free up to 60 days before arrival (CHF 50 handling fee), after that 50 %, and from 30 days before arrival 100 %. <a class=\"faq-link\" href=\"#mietbedingungen\">View rental terms ↓</a>",
+  termsTitle: "Rental terms",
+  termsBody: "<ol class=\"terms-list\"><li><strong>Booking:</strong> The booking is binding as soon as we have confirmed it by email.</li><li><strong>Payment:</strong> 30 % deposit within 10 days of the booking confirmation, the balance up to 30 days before arrival. For bookings made less than 30 days before arrival, the full amount is due immediately. Payment by QR bill or TWINT. There is no security deposit.</li><li><strong>Tourist tax:</strong> Charged separately and paid directly to the host, preferably via TWINT.</li><li><strong>Cancellation by guests:</strong> Free up to 60 days before arrival (CHF 50 handling fee), 59 to 30 days before arrival 50 % of the rental price, less than 30 days before arrival or in case of no-show 100 %. If we can re-let the dates, we refund the amounts paid minus CHF 50. The date we receive the cancellation by email applies.</li><li><strong>Cancellation insurance:</strong> We recommend travel cancellation insurance, for example for illness or accidents. Bad weather, lack of snow or closed lifts do not entitle you to free cancellation.</li><li><strong>Cancellation by us:</strong> If we have to cancel for an important reason, for example damage to the house, we refund all payments in full. Further claims are excluded.</li><li><strong>Your stay:</strong> Check-in from 14:00, check-out by 11:00. The apartment may be occupied by no more than the number of guests booked. Dogs only by arrangement.</li><li><strong>Care and cleaning:</strong> Guests do the final cleaning themselves; please bring bed linen and towels. Please report any damage straight away. Guests are liable for damage they cause.</li><li><strong>Winter:</strong> Winter clearing is limited. After snowfall, guests clear the last stretch of path to the chalet themselves.</li></ol>",
   availabilityEyebrow: "AVAILABLE OR BOOKED?",
   availabilityTitle: "Availability",
   availabilityBody: "Marked days are booked nights. A new arrival is possible on a departure day. For the whole chalet, both apartments need to be free.",
@@ -564,6 +572,10 @@ Object.assign(translations.nl, {
   faqTaxA: "Vóór aankomst vullen jullie een korte online pre-check-in in; de link krijgen jullie van ons. Daarna ontvangen jullie de Bellwald gastenkaart per e-mail. De toeristenbelasting (CHF 5.80 vanaf 16 jaar, CHF 2.90 van 6 tot 15 jaar, kinderen onder 6 gratis) betalen jullie direct aan de gastheer, graag via TWINT. <a class=\"faq-link\" href=\"Fotos/Chalet_Bellheim_Gaestemappe.pdf\" target=\"_blank\" rel=\"noopener\">Gastenmap downloaden (PDF) ↗</a>",
   faqKidsQ: "Is het chalet kindvriendelijk?",
   faqKidsA: "Zeker. Er is een IKEA-kinderstoel, twee sleetjes voor de sneeuw en in Wiishoru een vide met speelkamer en speelgoed. In de winter biedt de gastenkaart onder meer kinderopvang.",
+  faqPayQ: "Hoe werken betaling en annulering?",
+  faqPayA: "Na de boekingsbevestiging betalen jullie 30 % aanbetaling, het restbedrag is 30 dagen voor aankomst verschuldigd, per QR-factuur of TWINT. Er is geen borg. Annuleren is gratis tot 60 dagen voor aankomst (CHF 50 administratiekosten), daarna 50 % en vanaf 30 dagen voor aankomst 100 %. <a class=\"faq-link\" href=\"#mietbedingungen\">Huurvoorwaarden bekijken ↓</a>",
+  termsTitle: "Huurvoorwaarden",
+  termsBody: "<ol class=\"terms-list\"><li><strong>Boeking:</strong> De boeking is bindend zodra wij die per e-mail hebben bevestigd.</li><li><strong>Betaling:</strong> 30 % aanbetaling binnen 10 dagen na de boekingsbevestiging, het restbedrag uiterlijk 30 dagen voor aankomst. Bij boekingen minder dan 30 dagen voor aankomst is het volledige bedrag direct verschuldigd. Betalen kan per QR-factuur of TWINT. Er is geen borg.</li><li><strong>Toeristenbelasting:</strong> Komt er apart bij en wordt direct aan de gastheer betaald, graag via TWINT.</li><li><strong>Annulering door gasten:</strong> Tot 60 dagen voor aankomst gratis (CHF 50 administratiekosten), 59 tot 30 dagen voor aankomst 50 % van de huurprijs, minder dan 30 dagen voor aankomst of bij niet verschijnen 100 %. Kunnen wij de data opnieuw verhuren, dan betalen we de betaalde bedragen terug min CHF 50. Bepalend is de ontvangst van de annulering per e-mail.</li><li><strong>Annuleringsverzekering:</strong> Wij raden een annuleringsverzekering aan, bijvoorbeeld voor ziekte of ongeval. Slecht weer, sneeuwgebrek of gesloten liften geven geen recht op gratis annulering.</li><li><strong>Annulering door ons:</strong> Moeten wij om een belangrijke reden annuleren, bijvoorbeeld door schade aan het huis, dan betalen we alle betalingen volledig terug. Verdere aanspraken zijn uitgesloten.</li><li><strong>Verblijf:</strong> Inchecken vanaf 14:00 uur, uitchecken tot 11:00 uur. Het appartement mag door maximaal het geboekte aantal personen worden bewoond. Honden alleen in overleg.</li><li><strong>Zorg en schoonmaak:</strong> De eindschoonmaak doen de gasten zelf; neem beddengoed en handdoeken mee. Meld schade graag meteen. Gasten zijn aansprakelijk voor schade die ze zelf veroorzaken.</li><li><strong>Winter:</strong> Er is maar beperkte sneeuwruiming. Na sneeuwval ruimen de gasten het laatste stuk pad naar het chalet zelf.</li></ol>",
   availabilityEyebrow: "VRIJ OF BEZET?",
   availabilityTitle: "Beschikbaarheid",
   availabilityBody: "Gemarkeerd zijn de bezette nachten. Op een vertrekdag is een nieuwe aankomst mogelijk. Voor het hele chalet moeten beide appartementen vrij zijn.",
@@ -800,6 +812,10 @@ translations.fr = {
   faqTaxA: "Avant l’arrivée, vous remplissez un court pré-enregistrement en ligne, dont nous vous envoyons le lien. Vous recevez ensuite la carte d’hôte de Bellwald par e-mail. La taxe de séjour (CHF 5.80 dès 16 ans, CHF 2.90 de 6 à 15 ans, gratuit pour les enfants de moins de 6 ans) se paie directement à l’hôte, volontiers par TWINT. <a class=\"faq-link\" href=\"Fotos/Chalet_Bellheim_Gaestemappe.pdf\" target=\"_blank\" rel=\"noopener\">Télécharger le classeur d’accueil (PDF, en allemand) ↗</a>",
   faqKidsQ: "Le chalet est-il adapté aux enfants ?",
   faqKidsA: "Tout à fait. Il y a une chaise haute IKEA, deux luges pour la neige et, dans le Wiishoru, une mezzanine avec salle de jeux et jouets. En hiver, la carte d’hôte comprend notamment la garde d’enfants.",
+  faqPayQ: "Comment fonctionnent le paiement et l’annulation ?",
+  faqPayA: "Après la confirmation de réservation, vous versez un acompte de 30 %, le solde est dû 30 jours avant l’arrivée, par facture QR ou TWINT. Il n’y a pas de caution. L’annulation est gratuite jusqu’à 60 jours avant l’arrivée (frais de dossier CHF 50), ensuite 50 % et dès 30 jours avant l’arrivée 100 %. <a class=\"faq-link\" href=\"#mietbedingungen\">Voir les conditions de location ↓</a>",
+  termsTitle: "Conditions de location",
+  termsBody: "<ol class=\"terms-list\"><li><strong>Réservation :</strong> La réservation est ferme dès que nous l’avons confirmée par e-mail.</li><li><strong>Paiement :</strong> Acompte de 30 % dans les 10 jours suivant la confirmation de réservation, le solde au plus tard 30 jours avant l’arrivée. Pour les réservations à moins de 30 jours de l’arrivée, le montant total est dû immédiatement. Paiement par facture QR ou TWINT. Il n’y a pas de caution.</li><li><strong>Taxe de séjour :</strong> Elle s’ajoute séparément et se paie directement à l’hôte, volontiers par TWINT.</li><li><strong>Annulation par les hôtes :</strong> Gratuite jusqu’à 60 jours avant l’arrivée (frais de dossier CHF 50), de 59 à 30 jours avant l’arrivée 50 % du prix de location, moins de 30 jours avant l’arrivée ou en cas de non-présentation 100 %. Si nous pouvons relouer les dates, nous remboursons les montants versés, déduction faite de CHF 50. La date de réception de l’annulation par e-mail fait foi.</li><li><strong>Assurance annulation :</strong> Nous recommandons une assurance frais d’annulation, par exemple en cas de maladie ou d’accident. Le mauvais temps, le manque de neige ou des remontées mécaniques fermées ne donnent pas droit à une annulation gratuite.</li><li><strong>Annulation de notre part :</strong> Si nous devons annuler pour une raison importante, par exemple un dégât à la maison, nous remboursons l’intégralité des paiements. Toute autre prétention est exclue.</li><li><strong>Séjour :</strong> Arrivée dès 14h00, départ jusqu’à 11h00. L’appartement peut être occupé au maximum par le nombre de personnes réservé. Chiens uniquement sur entente.</li><li><strong>Soin et nettoyage :</strong> Le nettoyage final est fait par les hôtes ; merci d’apporter draps et linges. Merci de signaler tout dégât immédiatement. Les hôtes répondent des dégâts qu’ils causent.</li><li><strong>Hiver :</strong> Le service hivernal est réduit. Après une chute de neige, les hôtes déneigent eux-mêmes le dernier tronçon du chemin jusqu’au chalet.</li></ol>",
   availabilityEyebrow: "LIBRE OU OCCUPÉ ?",
   availabilityTitle: "Disponibilités",
   availabilityBody: "Les nuits occupées sont marquées. Une nouvelle arrivée est possible un jour de départ. Pour tout le chalet, les deux appartements doivent être libres.",
@@ -951,15 +967,42 @@ function setLanguage(language) {
     document.querySelectorAll("[data-mail-template]").forEach((element) => { element.href = mailHref; });
   }
   renderAvailability(selected);
-  localStorage.setItem("bellevue-language", selected);
 }
 
 const savedLanguage = localStorage.getItem("bellevue-language");
 const requestedLanguage = new URLSearchParams(window.location.search).get("lang");
 if (requestedLanguage && translations[requestedLanguage]) languageSelect.value = requestedLanguage;
 else if (savedLanguage && translations[savedLanguage]) languageSelect.value = savedLanguage;
+else {
+  // Erster Besuch: Sprache des Browsers verwenden (de/en/nl/fr), sonst Englisch
+  const browserLanguages = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+  const match = browserLanguages.map((code) => String(code).slice(0, 2).toLowerCase()).find((code) => translations[code]);
+  languageSelect.value = match || "en";
+}
 setLanguage(languageSelect.value);
-languageSelect.addEventListener("change", () => setLanguage(languageSelect.value));
+languageSelect.addEventListener("change", () => {
+  setLanguage(languageSelect.value);
+  localStorage.setItem("bellevue-language", languageSelect.value);
+});
+
+// Zugang-Fotos: Pfeile zeigen, dass man weiterwischen kann
+document.querySelectorAll("[data-strip]").forEach((wrap) => {
+  const strip = wrap.querySelector(".arrival-photos");
+  const update = () => {
+    const max = strip.scrollWidth - strip.clientWidth;
+    wrap.classList.toggle("can-prev", strip.scrollLeft > 8);
+    wrap.classList.toggle("can-next", max > 8 && strip.scrollLeft < max - 8);
+  };
+  wrap.querySelectorAll("[data-strip-dir]").forEach((button) => {
+    button.addEventListener("click", () => {
+      strip.scrollBy({ left: Number(button.dataset.stripDir) * strip.clientWidth * 0.8, behavior: "smooth" });
+    });
+  });
+  strip.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
+  strip.querySelectorAll("img").forEach((img) => img.addEventListener("load", update));
+  update();
+});
 
 // Freunde & Familie: Preise verschlüsselt (AES-256-CBC, Schlüssel per PBKDF2 aus dem Passwort)
 const friendBox = {"salt": "msgCYt0GcRVbIs4xpJFEqQ==", "iv": "DIKNEMlngUBZXkK9GPMSQg==", "data": "4zvD1l5O9f4woIdrxW4o8G/4i20wvmOqFXFH6GbD3fhL2pcTv9/Cb1/kFZXykcoXBD7qENtqeJdycZVwCp+P4nI9wi8vN0suf2ylWS7alDu9+MLZk5JXHxNvxPVDChwI4okh5hLe39y7E6UhGOUq85cNq4AVQh7mn86T270nMK8=", "iter": 150000};
@@ -1054,6 +1097,14 @@ document.addEventListener("click", (event) => {
   if ("onscrollend" in window) window.addEventListener("scrollend", () => setTimeout(realign, 60), { once: true });
   else setTimeout(realign, 1100);
 });
+
+// Mietbedingungen: beim Klick auf einen Link dorthin aufklappen
+const termsItem = document.querySelector("#mietbedingungen");
+if (termsItem) {
+  const openTerms = () => { termsItem.open = true; };
+  document.querySelectorAll('a[href="#mietbedingungen"]').forEach((link) => link.addEventListener("click", openTerms));
+  if (window.location.hash === "#mietbedingungen") openTerms();
+}
 
 // Anfrage-Button am Handy: nur zeigen, wenn weder Hero, Anfrage noch Footer sichtbar sind
 const mobileCta = document.querySelector(".mobile-cta");
